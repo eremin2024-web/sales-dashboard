@@ -1,8 +1,8 @@
 {
-  "updated": "27.11.2026",
+  "updated": "30.11.2026",
   "month": "2026-11",
-  "sourceRows": 285,
-  "sourceFile": "Исходник для дашборда(20261127-063745).xlsx",
+  "sourceRows": 307,
+  "sourceFile": "Исходник для дашборда(20261130-074213).xlsx",
   "partners": [
     {
       "name": "ВипСторе",
@@ -10,14 +10,14 @@
       "sales": 443500
     },
     {
-      "name": "Осипян",
-      "count": 50,
-      "sales": 261400
+      "name": "Куветов",
+      "count": 11,
+      "sales": 268400
     },
     {
-      "name": "Куветов",
-      "count": 10,
-      "sales": 261400
+      "name": "Осипян",
+      "count": 51,
+      "sales": 263600
     },
     {
       "name": "Переверзев",
@@ -25,19 +25,19 @@
       "sales": 194000
     },
     {
+      "name": "Асад",
+      "count": 13,
+      "sales": 179400
+    },
+    {
       "name": "Сабир",
       "count": 3,
       "sales": 157500
     },
     {
-      "name": "Асад",
-      "count": 10,
-      "sales": 112600
-    },
-    {
       "name": "Норайр",
-      "count": 21,
-      "sales": 96200
+      "count": 24,
+      "sales": 110000
     },
     {
       "name": "Нерсисян",
@@ -80,6 +80,11 @@
       "sales": 20000
     },
     {
+      "name": "Зиновкин",
+      "count": 3,
+      "sales": 16900
+    },
+    {
       "name": "Оганесян",
       "count": 5,
       "sales": 13000
@@ -98,11 +103,6 @@
       "name": "Ахаминов",
       "count": 3,
       "sales": 7900
-    },
-    {
-      "name": "Зиновкин",
-      "count": 2,
-      "sales": 4900
     },
     {
       "name": "Випномер",
@@ -125,57 +125,33 @@
       "sales": 2200
     },
     {
+      "name": "Магомед Джалилов",
+      "count": 1,
+      "sales": 2200
+    },
+    {
       "name": "Григорян",
+      "count": 1,
+      "sales": 2000
+    },
+    {
+      "name": "Саша Юрлов",
       "count": 1,
       "sales": 2000
     }
   ],
-  "logicVersion": "nov-27-285operations-25partner-groups-v19",
-  "elapsedDays": 27,
+  "logicVersion": "nov-30-307operations-partners-v20",
+  "elapsedDays": 29,
   "daysInMonth": 30,
   "sourceReconciliation": {
-    "previousSourceRows": 266,
-    "addedRows": 19,
-    "addedPersonalRevenue": 261000,
-    "addedPersonalCount": 12,
-    "changes": {
-      "Вася Царицыно": {
-        "revenue": 78000,
-        "count": 6
-      },
-      "Зиновкин": {
-        "revenue": 2500,
-        "count": 1
-      },
-      "Олеся Зюзина": {
-        "revenue": 64000,
-        "count": 1
-      },
-      "Асад": {
-        "revenue": 2000,
-        "count": 1
-      },
-      "ВипСторе": {
-        "revenue": 8000,
-        "count": 1
-      },
-      "Михаил Андреев": {
-        "revenue": 24000,
-        "count": 1
-      },
-      "Сабир": {
-        "revenue": 82500,
-        "count": 1
-      }
-    },
+    "previousSourceRows": 285,
+    "newRows": 22,
+    "addedPartnerRevenue": 106000,
     "newPartnerNames": [
-      "Олеся Зюзина",
-      "Михаил Андреев"
+      "Магомед Джалилов",
+      "Саша Юрлов"
     ],
-    "existingAliasReuse": [
-      "Вася Ди-Трейд Царицыно → Вася Царицыно",
-      "Сабир Хизриев → Сабир"
-    ],
-    "withdrawalSalesCountZero": true
+    "previousAliasesPreserved": true,
+    "withdrawalCountZero": true
   }
 }

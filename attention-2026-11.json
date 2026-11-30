@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "updated": "27.11.2026",
-  "sourceRows": 285,
-  "sourceFile": "Исходник для дашборда(20261127-063745).xlsx",
+  "updated": "30.11.2026",
+  "sourceRows": 307,
+  "sourceFile": "Исходник для дашборда(20261130-074213).xlsx",
   "rules": {
     "lowMarginProfitabilityBelow": 40,
     "knownResponsibles": [
@@ -21,15 +21,15 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 16,
-    "signals": 17,
-    "checksOk": 3,
-    "checksWarning": 5
+    "rowsWithAttention": 18,
+    "signals": 19,
+    "checksOk": 2,
+    "checksWarning": 6
   },
   "checks": {
     "low_margin": {
       "label": "Низкая маржа < 40%",
-      "count": 13,
+      "count": 14,
       "state": "warning"
     },
     "comment_review": {
@@ -54,8 +54,8 @@
     },
     "duplicate": {
       "label": "Возможный дубль",
-      "count": 0,
-      "state": "ok"
+      "count": 1,
+      "state": "warning"
     },
     "strange_status": {
       "label": "Странный статус",
@@ -381,20 +381,59 @@
           "label": "Низкая маржа 20%"
         }
       ]
+    },
+    {
+      "row": 302,
+      "date": "28.11.2026",
+      "phone": "9096623030",
+      "amount": 4000,
+      "cost": 1000,
+      "margin": 3000,
+      "profitability": 75,
+      "responsible": "Бабич Александр Алексеевич",
+      "buyer": "Частное лицо/рассрочка платежа",
+      "partner": null,
+      "comment": "Вместо тарифа проставьте Выход из Корп",
+      "issues": [
+        {
+          "type": "duplicate",
+          "label": "Тот же номер 9096623030 указан в строке 301, разные документы — проверить возможный дубль"
+        }
+      ]
+    },
+    {
+      "row": 304,
+      "date": "28.11.2026",
+      "phone": "9327779779",
+      "amount": 7000,
+      "cost": 5000,
+      "margin": 2000,
+      "profitability": 28.57,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Продажи айфон",
+      "partner": "Куветов",
+      "comment": "Куветов. 1063301-6774",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 28,6%"
+        }
+      ]
     }
   ],
-  "logicVersion": "nov-27-285operations-13lowmargin-ugarov-warning-retained-v19",
+  "logicVersion": "nov-30-307operations-duplicate-phone-flag-v20",
   "sourceReconciliation": {
-    "previousSourceRows": 266,
-    "newSourceRows": 285,
-    "newRows": 19,
-    "previousAlerts": 15,
-    "newAlerts": 1,
-    "previousSignals": 16,
-    "newSignals": 1,
-    "lowMarginCount": 13,
+    "previousSourceRows": 285,
+    "newSourceRows": 307,
+    "newRows": 22,
+    "previousAlerts": 16,
+    "newAlerts": 2,
+    "previousSignals": 17,
+    "newSignals": 2,
+    "lowMarginCount": 14,
     "existingUgarovReviewPreserved": true,
     "commentMarkerHits": 0,
-    "sameDocumentMultiplePhonesAreDistinctSales": true
+    "sameDocumentMultiplePhonesAreDistinctSales": true,
+    "possibleDuplicatePhone": "9096623030"
   }
 }

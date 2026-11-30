@@ -1,18 +1,18 @@
 {
   "month": "2026-11",
   "label": "Ноябрь 2026",
-  "updated": "27.11.2026",
+  "updated": "30.11.2026",
   "summary": {
-    "count": 64,
-    "sales": 505000,
-    "payout": 41920
+    "count": 72,
+    "sales": 531600,
+    "payout": 44580
   },
   "managers": [
     {
       "name": "Хасянов Илсаф Ханнянович",
-      "count": 23,
-      "sales": 270700,
-      "payout": 20920
+      "count": 25,
+      "sales": 277300,
+      "payout": 21580
     },
     {
       "name": "Назаров Дмитрий Александрович",
@@ -22,9 +22,9 @@
     },
     {
       "name": "Бабич Александр Алексеевич",
-      "count": 8,
-      "sales": 39000,
-      "payout": 3900
+      "count": 14,
+      "sales": 59000,
+      "payout": 5900
     },
     {
       "name": "Кулемин Алексей Александрович",
@@ -560,11 +560,75 @@
       "sales": 3300,
       "rate": 10,
       "payout": 330
+    },
+    {
+      "date": "27.11.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9368888485",
+      "sales": 3300,
+      "rate": 10,
+      "payout": 330
+    },
+    {
+      "date": "27.11.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9368888687",
+      "sales": 3300,
+      "rate": 10,
+      "payout": 330
+    },
+    {
+      "date": "28.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9327770023",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "28.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9055030222",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "28.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9663532727",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "28.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9096623030",
+      "sales": 4000,
+      "rate": 10,
+      "payout": 400
+    },
+    {
+      "date": "28.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9096623030",
+      "sales": 4000,
+      "rate": 10,
+      "payout": 400
+    },
+    {
+      "date": "29.11.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9683532727",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
     }
   ],
-  "sourceRows": 285,
-  "sourceFile": "Исходник для дашборда(20261127-063745).xlsx",
-  "logicVersion": "nov-27-285operations-cpo-64-commission-unchanged-v19",
+  "sourceRows": 307,
+  "sourceFile": "Исходник для дашборда(20261130-074213).xlsx",
+  "logicVersion": "nov-30-307operations-cpo-rules-preserved-v20",
   "exclusions": [
     {
       "buyer": "Слава Блэк Портация",
@@ -611,17 +675,13 @@
     }
   ],
   "sourceReconciliation": {
-    "previousSourceRows": 266,
-    "unchangedPreviousRows": 266,
-    "newCpoDeals": 2,
-    "newCpoRevenue": 6300,
-    "newCpoPayout": 630,
-    "newBabichPayout": 300,
-    "newFilimonovaToKulemin": {
-      "phone": "9264484040",
-      "sales": 3300,
-      "payout": 330
-    },
+    "previousSourceRows": 285,
+    "unchangedPreviousRows": 285,
+    "newCpoDeals": 8,
+    "newCpoRevenue": 26600,
+    "newCpoPayout": 2660,
+    "newBabichPayout": 2000,
+    "newKuleminBonus": 0,
     "priorUgarovPayoutRemainsProvisional": 400,
     "babichBonusRulesUnchanged": true,
     "OctoberHistoryUnchanged": true
