@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "updated": "30.11.2026",
-  "sourceRows": 307,
-  "sourceFile": "Исходник для дашборда(20261130-074213).xlsx",
+  "updated": "01.12.2026",
+  "sourceRows": 316,
+  "sourceFile": "Исходник для дашборда(20261201-085145).xlsx",
   "rules": {
     "lowMarginProfitabilityBelow": 40,
     "knownResponsibles": [
@@ -21,8 +21,8 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 18,
-    "signals": 19,
+    "rowsWithAttention": 19,
+    "signals": 20,
     "checksOk": 2,
     "checksWarning": 6
   },
@@ -54,7 +54,7 @@
     },
     "duplicate": {
       "label": "Возможный дубль",
-      "count": 1,
+      "count": 2,
       "state": "warning"
     },
     "strange_status": {
@@ -419,21 +419,44 @@
           "label": "Низкая маржа 28,6%"
         }
       ]
+    },
+    {
+      "row": 317,
+      "date": "30.11.2026",
+      "phone": "9264484040",
+      "amount": 3300,
+      "cost": 553,
+      "margin": 2747,
+      "profitability": 83.24,
+      "responsible": "Хасянов Илсаф Ханнянович",
+      "buyer": "Частное лицо(1)",
+      "partner": null,
+      "comment": null,
+      "issues": [
+        {
+          "type": "duplicate",
+          "label": "Повтор номера 9264484040: ранее продажа 26.11 у Филимоновой; разные документы и ответственные — проверить"
+        }
+      ]
     }
   ],
-  "logicVersion": "nov-30-307operations-duplicate-phone-flag-v20",
+  "logicVersion": "dec-01-nov-final-duplicate-9264484040-review-v21",
   "sourceReconciliation": {
-    "previousSourceRows": 285,
-    "newSourceRows": 307,
-    "newRows": 22,
-    "previousAlerts": 16,
-    "newAlerts": 2,
-    "previousSignals": 17,
-    "newSignals": 2,
+    "previousSourceRows": 307,
+    "newSourceRows": 316,
+    "addedRows": 10,
+    "removedRows": 1,
+    "priorAttentionRows": 18,
+    "newAttentionRows": 1,
+    "priorSignals": 19,
+    "newSignals": 1,
     "lowMarginCount": 14,
-    "existingUgarovReviewPreserved": true,
+    "priorUgarovReviewPreserved": true,
     "commentMarkerHits": 0,
-    "sameDocumentMultiplePhonesAreDistinctSales": true,
-    "possibleDuplicatePhone": "9096623030"
+    "possibleDuplicatePhones": [
+      "9096623030",
+      "9264484040"
+    ],
+    "sameDocumentMultiplePhonesAreDistinctSales": true
   }
 }

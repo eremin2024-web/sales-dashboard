@@ -1,8 +1,8 @@
 {
-  "updated": "30.11.2026",
+  "updated": "01.12.2026",
   "month": "2026-11",
-  "sourceRows": 307,
-  "sourceFile": "Исходник для дашборда(20261130-074213).xlsx",
+  "sourceRows": 316,
+  "sourceFile": "Исходник для дашборда(20261201-085145).xlsx",
   "partners": [
     {
       "name": "ВипСторе",
@@ -10,14 +10,19 @@
       "sales": 443500
     },
     {
+      "name": "Осипян",
+      "count": 54,
+      "sales": 269600
+    },
+    {
       "name": "Куветов",
       "count": 11,
       "sales": 268400
     },
     {
-      "name": "Осипян",
-      "count": 51,
-      "sales": 263600
+      "name": "Алаудинов",
+      "sales": 220000,
+      "count": 1
     },
     {
       "name": "Переверзев",
@@ -25,14 +30,14 @@
       "sales": 194000
     },
     {
-      "name": "Асад",
-      "count": 13,
-      "sales": 179400
-    },
-    {
       "name": "Сабир",
       "count": 3,
       "sales": 157500
+    },
+    {
+      "name": "Асад",
+      "count": 13,
+      "sales": 151400
     },
     {
       "name": "Норайр",
@@ -140,18 +145,19 @@
       "sales": 2000
     }
   ],
-  "logicVersion": "nov-30-307operations-partners-v20",
-  "elapsedDays": 29,
+  "logicVersion": "dec-01-nov-final-partners-v21",
+  "elapsedDays": 30,
   "daysInMonth": 30,
   "sourceReconciliation": {
-    "previousSourceRows": 285,
-    "newRows": 22,
-    "addedPartnerRevenue": 106000,
-    "newPartnerNames": [
-      "Магомед Джалилов",
-      "Саша Юрлов"
-    ],
-    "previousAliasesPreserved": true,
-    "withdrawalCountZero": true
+    "previousSourceRows": 307,
+    "sourceRows": 316,
+    "addedRows": 10,
+    "removedRows": 1,
+    "removedAsadSale": 30000,
+    "addedAsadSale": 2000,
+    "addedOsipyanSale": 6000,
+    "addedAlaudinovSale": 220000,
+    "existingHistoricalAlaudinovReused": true,
+    "OctoberHistoryUnchanged": true
   }
 }
