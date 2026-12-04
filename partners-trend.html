@@ -83,7 +83,7 @@ function render(){
  document.getElementById('best-growth').textContent=bestGrowth&&growth(bestGrowth)>0?bestGrowth.name+' · +'+formatCompact(growth(bestGrowth)):'—';
  lineChart(top);
  document.getElementById('trend-chart').innerHTML=top.map((p,idx)=>{
-   const vals=MONTHS.map(m=>metricVal(p,m)),max=Math.max(1,...vals),oct=vals[9],nov=vals[10]*NOV_DAYS/NOV_ELAPSED_DAYS,delta=nov-oct,deltaPct=oct?delta/oct*100:(nov>0?100:0),cls=delta>0?'up':delta<0?'down':'flat';
+   const vals=MONTHS.map(m=>metricVal(p,m)),max=Math.max(1,...vals),oct=vals[10],nov=vals[11]*NOV_DAYS/NOV_ELAPSED_DAYS,delta=nov-oct,deltaPct=oct?delta/oct*100:(nov>0?100:0),cls=delta>0?'up':delta<0?'down':'flat';
    const annualCount=MONTHS.reduce((s,m)=>s+Number(p.months.get(m)?.count||0),0);
    const bars=vals.map((v,i)=>{const bh=v?Math.max(5,v/max*44):2;return '<div class="month-cell '+(v?'':'zero')+'" title="'+MONTH_LABELS[i]+': '+format(v)+'"><div class="month-value">'+(v?formatCompact(v):'—')+'</div><div class="bar-zone"><div class="month-bar" style="height:'+bh+'px"></div></div></div>'}).join('');
    return '<div class="trend-row"><div class="partner-name"><span class="rank">'+(idx+1)+'</span>'+p.name+'<span class="partner-sub">'+annualCount+' продаж · декабрь '+rub(Number(p.months.get("2026-12")?.sales||0))+'</span></div>'+bars+
