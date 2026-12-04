@@ -1,0 +1,581 @@
+{
+  "month": "2026-12",
+  "updated": "04.12.2026",
+  "lastSale": "03.12.2026",
+  "sales": 428300,
+  "margin": 286308.7,
+  "profitability": 66.84770021013308,
+  "salesCount": 27,
+  "averageCheck": 15862.962962962964,
+  "directions": [
+    {
+      "name": "Личные продажи",
+      "plan": 3618274,
+      "fact": 394300,
+      "margin": 254584.87,
+      "count": 19,
+      "profitability": 64.56628709104743,
+      "averageCheck": 20752.63157894737,
+      "share": 92.06163903805744,
+      "completion": 10.897461054635443,
+      "remaining": 3223974
+    },
+    {
+      "name": "ЦПО",
+      "plan": 673234,
+      "fact": 23600,
+      "margin": 22338.84,
+      "count": 5,
+      "profitability": 94.65610169491525,
+      "averageCheck": 4720,
+      "share": 5.510156432407191,
+      "completion": 3.5054676382951544,
+      "remaining": 649634
+    },
+    {
+      "name": "Приложение",
+      "plan": 296726,
+      "fact": 10400,
+      "margin": 9384.99,
+      "count": 3,
+      "profitability": 90.24028846153847,
+      "averageCheck": 3466.6666666666665,
+      "share": 2.4282045295353725,
+      "completion": 3.504916994129264,
+      "remaining": 286326
+    }
+  ],
+  "bestPartner": {
+    "name": "Зайпула",
+    "count": 4,
+    "sales": 320000
+  },
+  "topPartners": [
+    {
+      "name": "Зайпула",
+      "count": 4,
+      "sales": 320000
+    },
+    {
+      "name": "Олеся Зюзина",
+      "count": 1,
+      "sales": 38500
+    },
+    {
+      "name": "Норайр",
+      "count": 6,
+      "sales": 16600
+    },
+    {
+      "name": "Осипян",
+      "count": 4,
+      "sales": 8000
+    },
+    {
+      "name": "Куветов",
+      "count": 2,
+      "sales": 7800
+    },
+    {
+      "name": "Слава Блэк",
+      "count": 2,
+      "sales": 2400
+    }
+  ],
+  "topMasks": [
+    {
+      "mask": "**********",
+      "count": 10,
+      "sales": 31100
+    },
+    {
+      "mask": "*****77777",
+      "count": 4,
+      "sales": 320000
+    },
+    {
+      "mask": "***AAABBCC",
+      "count": 3,
+      "sales": 11800
+    },
+    {
+      "mask": "***AAAA***",
+      "count": 3,
+      "sales": 7000
+    },
+    {
+      "mask": "***8888B88",
+      "count": 1,
+      "sales": 38500
+    },
+    {
+      "mask": "***AABBBAB",
+      "count": 1,
+      "sales": 9000
+    },
+    {
+      "mask": "******ABAB",
+      "count": 1,
+      "sales": 3300
+    },
+    {
+      "mask": "****AAAA**",
+      "count": 1,
+      "sales": 2200
+    },
+    {
+      "mask": "******0A0A",
+      "count": 1,
+      "sales": 2000
+    },
+    {
+      "mask": "*****ABABA",
+      "count": 1,
+      "sales": 1200
+    }
+  ],
+  "topSubMasks": [
+    {
+      "submask": "***6277777",
+      "count": 1,
+      "sales": 80000
+    },
+    {
+      "submask": "***3177777",
+      "count": 1,
+      "sales": 80000
+    },
+    {
+      "submask": "***4177777",
+      "count": 1,
+      "sales": 80000
+    },
+    {
+      "submask": "***4377777",
+      "count": 1,
+      "sales": 80000
+    },
+    {
+      "submask": "***8888188",
+      "count": 1,
+      "sales": 38500
+    },
+    {
+      "submask": "***5544454",
+      "count": 1,
+      "sales": 9000
+    },
+    {
+      "submask": "***8889",
+      "count": 1,
+      "sales": 5300
+    },
+    {
+      "submask": "***1119955",
+      "count": 1,
+      "sales": 4000
+    },
+    {
+      "submask": "***7250606",
+      "count": 1,
+      "sales": 4000
+    },
+    {
+      "submask": "***1111026",
+      "count": 2,
+      "sales": 4000
+    }
+  ],
+  "dailySales": [
+    {
+      "date": "01.12.2026",
+      "personal": 0,
+      "cpo": 9300,
+      "app": 0,
+      "total": 9300,
+      "count": 3
+    },
+    {
+      "date": "02.12.2026",
+      "personal": 85000,
+      "cpo": 0,
+      "app": 4000,
+      "total": 89000,
+      "count": 3
+    },
+    {
+      "date": "03.12.2026",
+      "personal": 309300,
+      "cpo": 14300,
+      "app": 6400,
+      "total": 330000,
+      "count": 21
+    },
+    {
+      "date": "04.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "05.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "06.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "07.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "08.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "09.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "10.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "11.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "12.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "13.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "14.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "15.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "16.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "17.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "18.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "19.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "20.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "21.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "22.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "23.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "24.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "25.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "26.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "27.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "28.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "29.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "30.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    },
+    {
+      "date": "31.12.2026",
+      "personal": 0,
+      "cpo": 0,
+      "app": 0,
+      "total": 0,
+      "count": 0
+    }
+  ],
+  "weekdays": [
+    {
+      "day": "Воскресенье",
+      "sales": 0,
+      "count": 0,
+      "averageCheck": 0
+    },
+    {
+      "day": "Понедельник",
+      "sales": 0,
+      "count": 0,
+      "averageCheck": 0
+    },
+    {
+      "day": "Вторник",
+      "sales": 9300,
+      "count": 3,
+      "averageCheck": 3100
+    },
+    {
+      "day": "Среда",
+      "sales": 89000,
+      "count": 3,
+      "averageCheck": 29666.666666666668
+    },
+    {
+      "day": "Четверг",
+      "sales": 330000,
+      "count": 21,
+      "averageCheck": 15714.285714285714
+    },
+    {
+      "day": "Пятница",
+      "sales": 0,
+      "count": 0,
+      "averageCheck": 0
+    },
+    {
+      "day": "Суббота",
+      "sales": 0,
+      "count": 0,
+      "averageCheck": 0
+    }
+  ],
+  "daily": {
+    "todaySales": 0,
+    "yesterdaySales": 330000,
+    "change": -100,
+    "averageDaily": 142766.66666666666,
+    "bestDaySales": 330000,
+    "bestDayDate": "03.12.2026",
+    "neededPerDay": 148569.07142857142,
+    "daysLeft": 28,
+    "planCompletion": 9.33474622262073,
+    "remaining": 4159934
+  },
+  "forecast": {
+    "month": 4425766.666666666,
+    "completion": 96.45904430041419,
+    "pace": 96.45904430041419,
+    "deviation": -3.5409556995858082,
+    "gap": -162467.33333333395
+  },
+  "sourceRows": 28,
+  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
+  "logicVersion": "dec-04-2026-december-initial-28rows-v1",
+  "classificationRules": {
+    "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
+    "referencePeriod": "01.10.2026–15.10.2026",
+    "effectiveFrom": "01.12.2026",
+    "referencePersonalResponsible": "Еремин Валентин Андреевич",
+    "newPersonalResponsible": "Кулемин Алексей Александрович",
+    "personalBuyerTypesObservedInReference": [
+      "Продажи айфон",
+      "Асад Портация",
+      "Слава Блэк Портация",
+      "Григорий Люкснамберс портация",
+      "Турланов Арсен RT100000258"
+    ],
+    "routing": [
+      "Ответственный 1c_iis — Приложение (без изменений).",
+      "Продажи Кулемина, соответствующие прежним личным продажам Еремина за 1–15 октября, — Личные продажи в общих данных; покупатель может быть «Продажи айфон» или контрагентом.",
+      "Существующие продажи Кулемина по ЦПО, включая обычные продажи покупателям, — ЦПО без изменения классификации, выплат и ставок.",
+      "Асад Портация и Слава Блэк Портация не образуют отдельного направления; в общих данных это личные продажи ответственного, в чистых исключаются; выплаты ЦПО за них не начисляются.",
+      "Исторические продажи до 01.11.2026 не переименовывать и не изменять."
+    ],
+    "existingCpoKuleminPreserved": true,
+    "cpoPayoutRulesPreserved": true,
+    "babichBonusPreserved": true,
+    "filimonovaCreditedToKulemin": true,
+    "cleanExclusionsPreserved": false,
+    "returnRulesPreserved": true,
+    "ownNumberWithdrawalCountZero": true,
+    "separateCounterpartyDirection": false,
+    "octoberDataImmutable": true,
+    "cleanExclusionBasis": "Только поле «Комментарий»",
+    "cleanExclusionMarker": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
+    "cleanExclusionOperation": "Подстрока в комментарии, в любом месте, независимо от регистра; другой текст до или после разрешён",
+    "cleanExclusionCounterpartyNamesIgnored": true,
+    "cleanExclusionByBuyer": false,
+    "cleanExclusionByPartner": false,
+    "cleanExclusionByResponsible": false,
+    "cleanExclusionByOldNames": false,
+    "historicalOctoberDataImmutable": true,
+    "excludedFromCleanWhenCommentContainsMarker": true,
+    "nonSaleReturnRulesPreserved": true,
+    "cleanExclusionMatchCount": 0,
+    "cleanCommentNormalization": "Свернуть повторяющиеся пробелы; искать фразу без учёта регистра; допускается другой текст вокруг фразы"
+  },
+  "cleanSalesRule": {
+    "effectiveFrom": "2026-11-01",
+    "sourceColumn": "Комментарий",
+    "containsText": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
+    "caseInsensitive": true,
+    "allowsOtherCommentText": true,
+    "excludeFromCleanOnly": true,
+    "doNotUseCounterpartyOrPartner": true,
+    "returnAndNonSaleRulesRemain": true,
+    "normalizeWhitespace": true,
+    "matchMode": "contains"
+  },
+  "sourceReconciliation": {
+    "newMonth": true,
+    "rows": 28,
+    "withdrawals": 1,
+    "withdrawalRevenue": 1000,
+    "withdrawalMargin": -2000,
+    "withdrawalExcludedFromCount": true,
+    "distinctPhonesWithinSameDocumentCountSeparately": true,
+    "cleanMarkerExclusions": 0,
+    "monthlyPlanProvisional": true,
+    "priorMonthsUnchanged": true
+  },
+  "cleanSalesDerivation": {
+    "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+    "rowsChecked": 28,
+    "rowsExcludedByCommentMarker": 0,
+    "amountExcludedByCommentMarker": 0,
+    "marginExcludedByCommentMarker": 0,
+    "note": "Один вывод собственного номера 9069990505: 1 000 ₽ выручки, -2 000 ₽ маржи и 0 продаж. Итого 28 операций и 27 продаж."
+  }
+}

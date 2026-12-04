@@ -1,0 +1,48 @@
+{
+  "updated": "04.12.2026",
+  "month": "2026-12",
+  "sourceRows": 28,
+  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "partners": [
+    {
+      "name": "Зайпула",
+      "count": 4,
+      "sales": 320000
+    },
+    {
+      "name": "Олеся Зюзина",
+      "count": 1,
+      "sales": 38500
+    },
+    {
+      "name": "Норайр",
+      "count": 6,
+      "sales": 16600
+    },
+    {
+      "name": "Осипян",
+      "count": 4,
+      "sales": 8000
+    },
+    {
+      "name": "Куветов",
+      "count": 2,
+      "sales": 7800
+    },
+    {
+      "name": "Слава Блэк",
+      "count": 2,
+      "sales": 2400
+    }
+  ],
+  "logicVersion": "dec-04-2026-partners-v1",
+  "elapsedDays": 3,
+  "daysInMonth": 31,
+  "sourceReconciliation": {
+    "priorMonth": "2026-11",
+    "newGroups": [
+      "Зайпула"
+    ],
+    "priorMonthsUnchanged": true
+  }
+}

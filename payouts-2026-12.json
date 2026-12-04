@@ -1,0 +1,89 @@
+{
+  "month": "2026-12",
+  "label": "Декабрь 2026",
+  "updated": "04.12.2026",
+  "summary": {
+    "count": 5,
+    "sales": 23600,
+    "payout": 2360
+  },
+  "managers": [
+    {
+      "name": "Хасянов Илсаф Ханнянович",
+      "count": 4,
+      "sales": 20300,
+      "payout": 2030
+    },
+    {
+      "name": "Бабич Александр Алексеевич",
+      "count": 1,
+      "sales": 3300,
+      "payout": 330
+    }
+  ],
+  "details": [
+    {
+      "date": "01.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9670629399",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "01.12.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9770779494",
+      "sales": 3300,
+      "rate": 10,
+      "payout": 330
+    },
+    {
+      "date": "01.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9005555131",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "03.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "7738889",
+      "sales": 5300,
+      "rate": 10,
+      "payout": 530
+    },
+    {
+      "date": "03.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9855544454",
+      "sales": 9000,
+      "rate": 10,
+      "payout": 900
+    }
+  ],
+  "sourceRows": 28,
+  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "logicVersion": "dec-04-2026-cpo-october-rates-preserved-v1",
+  "exclusions": [],
+  "classificationRules": {
+    "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
+    "Слава Блэк Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
+    "Кулемин + Продажи айфон": "Личные продажи",
+    "Кулемин + остальные обычные покупатели": "ЦПО",
+    "cleanExclusionBasis": "Комментарий",
+    "cleanExclusionMarker": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
+    "cleanExclusionByBuyer": false,
+    "oldPartnerNameExclusionDisabled": true,
+    "cpoPayoutLogicUnchanged": true
+  },
+  "personalsExcludedFromCpo": [],
+  "sourceReconciliation": {
+    "monthReset": true,
+    "babichPayoutStandard10Percent": true,
+    "filimonovaAndKuleminBonusPoliciesUnchanged": true,
+    "withdrawalExcluded": true,
+    "priorMonthsUnchanged": true
+  }
+}

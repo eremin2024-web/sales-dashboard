@@ -1,0 +1,124 @@
+{
+  "month": "2026-12",
+  "updated": "04.12.2026",
+  "sourceRows": 28,
+  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "rules": {
+    "lowMarginProfitabilityBelow": 40,
+    "knownResponsibles": [
+      "1c_iis",
+      "Бабич Александр Алексеевич",
+      "Еремин Валентин Андреевич",
+      "Кулемин Алексей Александрович",
+      "Назаров Дмитрий Александрович",
+      "Филимонова Анастасия Вячеславовна",
+      "Хасянов Илсаф Ханнянович",
+      "Хусеинов Руфат Рафекович"
+    ],
+    "statusColumnPresent": false,
+    "returnMarkerNonSale": true,
+    "cleanExclusionMarker": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
+    "cleanExclusionColumn": "Комментарий"
+  },
+  "summary": {
+    "rowsWithAttention": 2,
+    "signals": 2,
+    "checksOk": 7,
+    "checksWarning": 1
+  },
+  "checks": {
+    "low_margin": {
+      "label": "Низкая маржа < 40%",
+      "count": 2,
+      "state": "warning"
+    },
+    "comment_review": {
+      "label": "Комментарии для проверки",
+      "count": 0,
+      "state": "ok"
+    },
+    "empty_phone": {
+      "label": "Пустой телефон",
+      "count": 0,
+      "state": "ok"
+    },
+    "unknown_responsible": {
+      "label": "Неизвестный ответственный",
+      "count": 0,
+      "state": "ok"
+    },
+    "new_manager": {
+      "label": "Новый менеджер",
+      "count": 0,
+      "state": "ok"
+    },
+    "duplicate": {
+      "label": "Возможный дубль",
+      "count": 0,
+      "state": "ok"
+    },
+    "strange_status": {
+      "label": "Странный статус",
+      "count": 0,
+      "state": "na"
+    },
+    "no_partner": {
+      "label": "Продажа без партнёра",
+      "count": 0,
+      "state": "ok"
+    },
+    "clean_comment_marker": {
+      "label": "Явных исключений из чистых по комментарию",
+      "count": 0,
+      "state": "ok"
+    }
+  },
+  "issues": [
+    {
+      "row": 5,
+      "date": "02.12.2026",
+      "phone": "9069990505",
+      "amount": 1000,
+      "cost": 3000,
+      "margin": -2000,
+      "profitability": -200,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Григорий Люкснамберс портация",
+      "partner": null,
+      "comment": "Вывод собственного номера",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа -200%"
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "date": "03.12.2026",
+      "phone": "9654064646",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    }
+  ],
+  "logicVersion": "dec-04-2026-attention-v1",
+  "sourceReconciliation": {
+    "newMonth": true,
+    "sourceRows": 28,
+    "withdrawalNegativeMarginFlagged": true,
+    "distinctPhonesWithinSameDocumentNotDuplicate": true,
+    "priorMonthAlertsUnchanged": true
+  }
+}
