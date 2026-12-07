@@ -1,92 +1,162 @@
 {
   "month": "2026-12",
-  "updated": "04.12.2026",
-  "lastSale": "03.12.2026",
-  "sales": 428300,
-  "margin": 286308.7,
-  "profitability": 66.84770021013308,
-  "salesCount": 27,
-  "averageCheck": 15862.962962962964,
+  "updated": "07.12.2026",
+  "lastSale": "06.12.2026",
+  "sales": 1266600,
+  "margin": 917610.11,
+  "profitability": 72.44671640612663,
+  "salesCount": 114,
+  "averageCheck": 11110.526315789473,
   "directions": [
     {
       "name": "Личные продажи",
       "plan": 3618274,
-      "fact": 394300,
-      "margin": 254584.87,
-      "count": 19,
-      "profitability": 64.56628709104743,
-      "averageCheck": 20752.63157894737,
-      "share": 92.06163903805744,
-      "completion": 10.897461054635443,
-      "remaining": 3223974
+      "fact": 1219100,
+      "margin": 876193.48,
+      "count": 101,
+      "profitability": 71.8721581494545,
+      "averageCheck": 12070.29702970297,
+      "share": 96.2498026211906,
+      "completion": 33.69286018692891,
+      "remaining": 2399174
     },
     {
       "name": "ЦПО",
       "plan": 673234,
-      "fact": 23600,
-      "margin": 22338.84,
-      "count": 5,
-      "profitability": 94.65610169491525,
-      "averageCheck": 4720,
-      "share": 5.510156432407191,
-      "completion": 3.5054676382951544,
-      "remaining": 649634
+      "fact": 29900,
+      "margin": 26638.84,
+      "count": 7,
+      "profitability": 89.09311036789298,
+      "averageCheck": 4271.428571428572,
+      "share": 2.360650560555819,
+      "completion": 4.441249253602759,
+      "remaining": 643334
     },
     {
       "name": "Приложение",
       "plan": 296726,
-      "fact": 10400,
-      "margin": 9384.99,
-      "count": 3,
-      "profitability": 90.24028846153847,
-      "averageCheck": 3466.6666666666665,
-      "share": 2.4282045295353725,
-      "completion": 3.504916994129264,
-      "remaining": 286326
+      "fact": 17600,
+      "margin": 14777.79,
+      "count": 6,
+      "profitability": 83.96471590909091,
+      "averageCheck": 2933.3333333333335,
+      "share": 1.3895468182535924,
+      "completion": 5.931397990064909,
+      "remaining": 279126
     }
   ],
   "bestPartner": {
-    "name": "Зайпула",
-    "count": 4,
-    "sales": 320000
+    "name": "Асад",
+    "sales": 513300,
+    "count": 55
   },
   "topPartners": [
     {
+      "name": "Асад",
+      "sales": 513300,
+      "count": 55
+    },
+    {
       "name": "Зайпула",
-      "count": 4,
-      "sales": 320000
+      "sales": 320000,
+      "count": 4
+    },
+    {
+      "name": "ВипСторе",
+      "sales": 80000,
+      "count": 1
+    },
+    {
+      "name": "Григорий Люкснамберс",
+      "sales": 71200,
+      "count": 9
+    },
+    {
+      "name": "Василий Неловкин",
+      "sales": 46000,
+      "count": 1
     },
     {
       "name": "Олеся Зюзина",
-      "count": 1,
-      "sales": 38500
+      "sales": 38500,
+      "count": 1
     },
     {
-      "name": "Норайр",
-      "count": 6,
-      "sales": 16600
-    },
-    {
-      "name": "Осипян",
-      "count": 4,
-      "sales": 8000
-    },
-    {
-      "name": "Куветов",
-      "count": 2,
-      "sales": 7800
+      "name": "Гагик Нерсисян",
+      "sales": 34000,
+      "count": 1
     },
     {
       "name": "Слава Блэк",
-      "count": 2,
-      "sales": 2400
+      "sales": 30400,
+      "count": 3
+    },
+    {
+      "name": "Куветов",
+      "sales": 20500,
+      "count": 4
+    },
+    {
+      "name": "Норайр",
+      "sales": 16600,
+      "count": 6
+    },
+    {
+      "name": "Осипян",
+      "sales": 16000,
+      "count": 6
+    },
+    {
+      "name": "Амигос",
+      "sales": 8800,
+      "count": 3
+    },
+    {
+      "name": "Сатуев Хамзат",
+      "sales": 6500,
+      "count": 1
+    },
+    {
+      "name": "Йося",
+      "sales": 6000,
+      "count": 2
+    },
+    {
+      "name": "Дима Карпов",
+      "sales": 4000,
+      "count": 2
+    },
+    {
+      "name": "Випномер95",
+      "sales": 3800,
+      "count": 1
+    },
+    {
+      "name": "Сидаков Ринат",
+      "sales": 2500,
+      "count": 1
     }
   ],
   "topMasks": [
     {
       "mask": "**********",
-      "count": 10,
-      "sales": 31100
+      "count": 37,
+      "sales": 220400
+    },
+    {
+      "mask": "******ABAB",
+      "count": 7,
+      "sales": 13200
+    },
+    {
+      "mask": "***AAA****",
+      "count": 7,
+      "sales": 10500
+    },
+    {
+      "mask": "***AAAA*A*",
+      "count": 5,
+      "sales": 7500
     },
     {
       "mask": "*****77777",
@@ -95,43 +165,28 @@
     },
     {
       "mask": "***AAABBCC",
-      "count": 3,
-      "sales": 11800
+      "count": 4,
+      "sales": 15800
     },
     {
       "mask": "***AAAA***",
+      "count": 4,
+      "sales": 9000
+    },
+    {
+      "mask": "******0A0A",
       "count": 3,
       "sales": 7000
     },
     {
-      "mask": "***8888B88",
-      "count": 1,
-      "sales": 38500
+      "mask": "***AAA*BB*",
+      "count": 3,
+      "sales": 4500
     },
     {
-      "mask": "***AABBBAB",
-      "count": 1,
-      "sales": 9000
-    },
-    {
-      "mask": "******ABAB",
-      "count": 1,
-      "sales": 3300
-    },
-    {
-      "mask": "****AAAA**",
-      "count": 1,
-      "sales": 2200
-    },
-    {
-      "mask": "******0A0A",
-      "count": 1,
-      "sales": 2000
-    },
-    {
-      "mask": "*****ABABA",
-      "count": 1,
-      "sales": 1200
+      "mask": "*****55555",
+      "count": 2,
+      "sales": 140000
     }
   ],
   "topSubMasks": [
@@ -156,34 +211,34 @@
       "sales": 80000
     },
     {
-      "submask": "***8888188",
+      "submask": "***9999636",
       "count": 1,
-      "sales": 38500
+      "sales": 80000
     },
     {
-      "submask": "***5544454",
+      "submask": "***2266666",
       "count": 1,
-      "sales": 9000
+      "sales": 77000
     },
     {
-      "submask": "***8889",
+      "submask": "***6655555",
       "count": 1,
-      "sales": 5300
+      "sales": 70000
     },
     {
-      "submask": "***1119955",
+      "submask": "***0188888",
       "count": 1,
-      "sales": 4000
+      "sales": 70000
     },
     {
-      "submask": "***7250606",
+      "submask": "***1955555",
       "count": 1,
-      "sales": 4000
+      "sales": 70000
     },
     {
-      "submask": "***1111026",
-      "count": 2,
-      "sales": 4000
+      "submask": "***1110000",
+      "count": 1,
+      "sales": 63000
     }
   ],
   "dailySales": [
@@ -213,27 +268,27 @@
     },
     {
       "date": "04.12.2026",
-      "personal": 0,
+      "personal": 103700,
       "cpo": 0,
-      "app": 0,
-      "total": 0,
-      "count": 0
+      "app": 2400,
+      "total": 106100,
+      "count": 8
     },
     {
       "date": "05.12.2026",
-      "personal": 0,
-      "cpo": 0,
-      "app": 0,
-      "total": 0,
-      "count": 0
+      "personal": 685800,
+      "cpo": 3000,
+      "app": 2400,
+      "total": 691200,
+      "count": 68
     },
     {
       "date": "06.12.2026",
-      "personal": 0,
-      "cpo": 0,
-      "app": 0,
-      "total": 0,
-      "count": 0
+      "personal": 35300,
+      "cpo": 3300,
+      "app": 2400,
+      "total": 41000,
+      "count": 11
     },
     {
       "date": "07.12.2026",
@@ -439,9 +494,9 @@
   "weekdays": [
     {
       "day": "Воскресенье",
-      "sales": 0,
-      "count": 0,
-      "averageCheck": 0
+      "sales": 41000,
+      "count": 11,
+      "averageCheck": 3727.2727272727275
     },
     {
       "day": "Понедельник",
@@ -469,40 +524,40 @@
     },
     {
       "day": "Пятница",
-      "sales": 0,
-      "count": 0,
-      "averageCheck": 0
+      "sales": 106100,
+      "count": 8,
+      "averageCheck": 13262.5
     },
     {
       "day": "Суббота",
-      "sales": 0,
-      "count": 0,
-      "averageCheck": 0
+      "sales": 691200,
+      "count": 68,
+      "averageCheck": 10164.70588235294
     }
   ],
   "daily": {
     "todaySales": 0,
-    "yesterdaySales": 330000,
+    "yesterdaySales": 41000,
     "change": -100,
-    "averageDaily": 142766.66666666666,
-    "bestDaySales": 330000,
-    "bestDayDate": "03.12.2026",
-    "neededPerDay": 148569.07142857142,
-    "daysLeft": 28,
-    "planCompletion": 9.33474622262073,
-    "remaining": 4159934
+    "averageDaily": 211100,
+    "bestDaySales": 691200,
+    "bestDayDate": "05.12.2026",
+    "neededPerDay": 132865.36,
+    "daysLeft": 25,
+    "planCompletion": 27.605392401520934,
+    "remaining": 3321634
   },
   "forecast": {
-    "month": 4425766.666666666,
-    "completion": 96.45904430041419,
-    "pace": 96.45904430041419,
-    "deviation": -3.5409556995858082,
-    "gap": -162467.33333333395
+    "month": 6544100,
+    "completion": 142.62786074119148,
+    "pace": 142.62786074119148,
+    "deviation": 42.62786074119148,
+    "gap": 1955866
   },
-  "sourceRows": 28,
-  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "sourceRows": 115,
+  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-04-2026-december-initial-28rows-v1",
+  "logicVersion": "dec-07-115rows-multiple-phones-per-document-v2",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -559,8 +614,13 @@
     "matchMode": "contains"
   },
   "sourceReconciliation": {
-    "newMonth": true,
-    "rows": 28,
+    "previousFile": "Исходник для дашборда(20261204-064234).xlsx",
+    "previousRows": 28,
+    "unchangedRows": 28,
+    "newRows": 87,
+    "addedRevenue": 838300,
+    "addedMargin": 631301.41,
+    "addedCount": 87,
     "withdrawals": 1,
     "withdrawalRevenue": 1000,
     "withdrawalMargin": -2000,
@@ -571,11 +631,11 @@
     "priorMonthsUnchanged": true
   },
   "cleanSalesDerivation": {
-    "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
-    "rowsChecked": 28,
+    "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
+    "rowsChecked": 115,
     "rowsExcludedByCommentMarker": 0,
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
-    "note": "Один вывод собственного номера 9069990505: 1 000 ₽ выручки, -2 000 ₽ маржи и 0 продаж. Итого 28 операций и 27 продаж."
+    "note": "115 операций за 1–6 декабря. Один вывод собственного номера на 1000 ₽ (маржа -2000 ₽) не учитывается как продажа. Итого 114 продаж."
   }
 }

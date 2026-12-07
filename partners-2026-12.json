@@ -1,48 +1,102 @@
 {
-  "updated": "04.12.2026",
+  "updated": "07.12.2026",
   "month": "2026-12",
-  "sourceRows": 28,
-  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
+  "sourceRows": 115,
+  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
   "partners": [
     {
+      "name": "Асад",
+      "sales": 513300,
+      "count": 55
+    },
+    {
       "name": "Зайпула",
-      "count": 4,
-      "sales": 320000
+      "sales": 320000,
+      "count": 4
+    },
+    {
+      "name": "ВипСторе",
+      "sales": 80000,
+      "count": 1
+    },
+    {
+      "name": "Григорий Люкснамберс",
+      "sales": 71200,
+      "count": 9
+    },
+    {
+      "name": "Василий Неловкин",
+      "sales": 46000,
+      "count": 1
     },
     {
       "name": "Олеся Зюзина",
-      "count": 1,
-      "sales": 38500
+      "sales": 38500,
+      "count": 1
     },
     {
-      "name": "Норайр",
-      "count": 6,
-      "sales": 16600
-    },
-    {
-      "name": "Осипян",
-      "count": 4,
-      "sales": 8000
-    },
-    {
-      "name": "Куветов",
-      "count": 2,
-      "sales": 7800
+      "name": "Гагик Нерсисян",
+      "sales": 34000,
+      "count": 1
     },
     {
       "name": "Слава Блэк",
-      "count": 2,
-      "sales": 2400
+      "sales": 30400,
+      "count": 3
+    },
+    {
+      "name": "Куветов",
+      "sales": 20500,
+      "count": 4
+    },
+    {
+      "name": "Норайр",
+      "sales": 16600,
+      "count": 6
+    },
+    {
+      "name": "Осипян",
+      "sales": 16000,
+      "count": 6
+    },
+    {
+      "name": "Амигос",
+      "sales": 8800,
+      "count": 3
+    },
+    {
+      "name": "Сатуев Хамзат",
+      "sales": 6500,
+      "count": 1
+    },
+    {
+      "name": "Йося",
+      "sales": 6000,
+      "count": 2
+    },
+    {
+      "name": "Дима Карпов",
+      "sales": 4000,
+      "count": 2
+    },
+    {
+      "name": "Випномер95",
+      "sales": 3800,
+      "count": 1
+    },
+    {
+      "name": "Сидаков Ринат",
+      "sales": 2500,
+      "count": 1
     }
   ],
-  "logicVersion": "dec-04-2026-partners-v1",
-  "elapsedDays": 3,
+  "logicVersion": "dec-07-partners-17groups-v2",
+  "elapsedDays": 6,
   "daysInMonth": 31,
   "sourceReconciliation": {
-    "priorMonth": "2026-11",
-    "newGroups": [
-      "Зайпула"
-    ],
-    "priorMonthsUnchanged": true
+    "previousSourceRows": 28,
+    "newSourceRows": 115,
+    "priorMonthUnchanged": true,
+    "withdrawalCountZero": true
   }
 }

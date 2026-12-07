@@ -1,11 +1,11 @@
 {
   "month": "2026-12",
   "label": "Декабрь 2026",
-  "updated": "04.12.2026",
+  "updated": "07.12.2026",
   "summary": {
-    "count": 5,
-    "sales": 23600,
-    "payout": 2360
+    "count": 7,
+    "sales": 29900,
+    "payout": 2990
   },
   "managers": [
     {
@@ -16,9 +16,9 @@
     },
     {
       "name": "Бабич Александр Алексеевич",
-      "count": 1,
-      "sales": 3300,
-      "payout": 330
+      "count": 3,
+      "sales": 9600,
+      "payout": 960
     }
   ],
   "details": [
@@ -61,11 +61,27 @@
       "sales": 9000,
       "rate": 10,
       "payout": 900
+    },
+    {
+      "date": "05.12.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9898919393",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "06.12.2026",
+      "manager": "Бабич Александр Алексеевич",
+      "phone": "9959941112",
+      "sales": 3300,
+      "rate": 10,
+      "payout": 330
     }
   ],
-  "sourceRows": 28,
-  "sourceFile": "Исходник для дашборда(20261204-064234).xlsx",
-  "logicVersion": "dec-04-2026-cpo-october-rates-preserved-v1",
+  "sourceRows": 115,
+  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
+  "logicVersion": "dec-07-cpo-seven-sales-v2",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -80,10 +96,14 @@
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
-    "monthReset": true,
-    "babichPayoutStandard10Percent": true,
-    "filimonovaAndKuleminBonusPoliciesUnchanged": true,
-    "withdrawalExcluded": true,
-    "priorMonthsUnchanged": true
+    "previousSourceRows": 28,
+    "newSourceRows": 115,
+    "unchangedPreviousRows": 28,
+    "newCpoDeals": 2,
+    "newCpoRevenue": 6300,
+    "newCpoPayout": 630,
+    "octoberRatesPreserved": true,
+    "babichRulesUnchanged": true,
+    "filimonovaAndKuleminBonusPoliciesUnchanged": true
   }
 }
