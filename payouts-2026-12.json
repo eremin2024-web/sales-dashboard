@@ -1,18 +1,18 @@
 {
   "month": "2026-12",
   "label": "Декабрь 2026",
-  "updated": "07.12.2026",
+  "updated": "09.12.2026",
   "summary": {
-    "count": 7,
-    "sales": 29900,
-    "payout": 2990
+    "count": 8,
+    "sales": 32900,
+    "payout": 3290
   },
   "managers": [
     {
       "name": "Хасянов Илсаф Ханнянович",
-      "count": 4,
-      "sales": 20300,
-      "payout": 2030
+      "count": 5,
+      "sales": 23300,
+      "payout": 2330
     },
     {
       "name": "Бабич Александр Алексеевич",
@@ -77,11 +77,19 @@
       "sales": 3300,
       "rate": 10,
       "payout": 330
+    },
+    {
+      "date": "07.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9671230303",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
     }
   ],
-  "sourceRows": 115,
-  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
-  "logicVersion": "dec-07-cpo-seven-sales-v2",
+  "sourceRows": 172,
+  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
+  "logicVersion": "dec-09-cpo-eight-sales-v3",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -96,14 +104,15 @@
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
-    "previousSourceRows": 28,
-    "newSourceRows": 115,
-    "unchangedPreviousRows": 28,
-    "newCpoDeals": 2,
-    "newCpoRevenue": 6300,
-    "newCpoPayout": 630,
+    "previousSourceRows": 115,
+    "newSourceRows": 172,
+    "unchangedPreviousRows": 115,
+    "newCpoDeals": 1,
+    "newCpoRevenue": 3000,
+    "newCpoPayout": 300,
     "octoberRatesPreserved": true,
     "babichRulesUnchanged": true,
-    "filimonovaAndKuleminBonusPoliciesUnchanged": true
+    "filimonovaAndKuleminBonusPoliciesUnchanged": true,
+    "priorMonthsUnchanged": true
   }
 }

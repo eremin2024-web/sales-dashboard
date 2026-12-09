@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "updated": "07.12.2026",
-  "sourceRows": 115,
-  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
+  "updated": "09.12.2026",
+  "sourceRows": 172,
+  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
   "rules": {
     "lowMarginProfitabilityBelow": 40,
     "knownResponsibles": [
@@ -21,15 +21,15 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 24,
-    "signals": 24,
+    "rowsWithAttention": 36,
+    "signals": 36,
     "checksOk": 6,
     "checksWarning": 2
   },
   "checks": {
     "low_margin": {
       "label": "Низкая маржа < 40%",
-      "count": 22,
+      "count": 34,
       "state": "warning"
     },
     "comment_review": {
@@ -529,20 +529,250 @@
           "label": "Номер содержит 7 цифр — проверить формат и корректность"
         }
       ]
+    },
+    {
+      "row": 119,
+      "date": "07.12.2026",
+      "phone": "9031232002",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 124,
+      "date": "07.12.2026",
+      "phone": "9175750005",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 125,
+      "date": "07.12.2026",
+      "phone": "9320000789",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 126,
+      "date": "07.12.2026",
+      "phone": "9660710007",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 128,
+      "date": "07.12.2026",
+      "phone": "9671201212",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 131,
+      "date": "07.12.2026",
+      "phone": "9690000350",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 132,
+      "date": "07.12.2026",
+      "phone": "9690000713",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 133,
+      "date": "07.12.2026",
+      "phone": "9690000887",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 135,
+      "date": "07.12.2026",
+      "phone": "9954444426",
+      "amount": 2200,
+      "cost": 3000,
+      "margin": -800,
+      "profitability": -36.36,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Продажи айфон",
+      "partner": "Осипян",
+      "comment": "Осипян.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа -36.36%"
+        }
+      ]
+    },
+    {
+      "row": 142,
+      "date": "07.12.2026",
+      "phone": "9680400303",
+      "amount": 1500,
+      "cost": 1500,
+      "margin": 0,
+      "profitability": 0,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Асад Портация",
+      "partner": "Асад",
+      "comment": "Асад.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 0%"
+        }
+      ]
+    },
+    {
+      "row": 143,
+      "date": "07.12.2026",
+      "phone": "9688050808",
+      "amount": 1500,
+      "cost": 1000,
+      "margin": 500,
+      "profitability": 33.33,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Асад Портация",
+      "partner": "Асад",
+      "comment": "Асад.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 33.33%"
+        }
+      ]
+    },
+    {
+      "row": 144,
+      "date": "07.12.2026",
+      "phone": "9690009060",
+      "amount": 2500,
+      "cost": 2400,
+      "margin": 100,
+      "profitability": 4,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Асад Портация",
+      "partner": "Асад",
+      "comment": "Асад.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 4%"
+        }
+      ]
     }
   ],
-  "logicVersion": "dec-07-22lowmargin-2shortphone-v2",
+  "logicVersion": "dec-09-34lowmargin-2shortphone-v3",
   "sourceReconciliation": {
-    "previousSourceRows": 28,
-    "newSourceRows": 115,
-    "newRows": 87,
-    "lowMarginCount": 22,
+    "previousSourceRows": 115,
+    "newSourceRows": 172,
+    "newRows": 57,
+    "newLowMarginCount": 12,
+    "lowMarginCount": 34,
     "shortPhones": [
       "7738889",
       "6449009"
     ],
     "noDuplicatePhones": true,
     "cleanMarkerHits": 0,
+    "blankMarginZeroRow": 142,
     "priorMonthsUnchanged": true
   }
 }

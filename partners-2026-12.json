@@ -1,18 +1,23 @@
 {
-  "updated": "07.12.2026",
+  "updated": "09.12.2026",
   "month": "2026-12",
-  "sourceRows": 115,
-  "sourceFile": "Исходник для дашборда(20261207-063444).xlsx",
+  "sourceRows": 172,
+  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
   "partners": [
     {
       "name": "Асад",
-      "sales": 513300,
-      "count": 55
+      "sales": 653300,
+      "count": 63
     },
     {
       "name": "Зайпула",
       "sales": 320000,
       "count": 4
+    },
+    {
+      "name": "Вася Царицыно",
+      "sales": 300000,
+      "count": 19
     },
     {
       "name": "ВипСторе",
@@ -25,9 +30,29 @@
       "count": 9
     },
     {
+      "name": "Гагик Нерсисян",
+      "sales": 66400,
+      "count": 3
+    },
+    {
+      "name": "Влад Ом",
+      "sales": 55000,
+      "count": 1
+    },
+    {
+      "name": "Слава Блэк",
+      "sales": 49600,
+      "count": 19
+    },
+    {
       "name": "Василий Неловкин",
       "sales": 46000,
       "count": 1
+    },
+    {
+      "name": "Осипян",
+      "sales": 44100,
+      "count": 10
     },
     {
       "name": "Олеся Зюзина",
@@ -35,29 +60,19 @@
       "count": 1
     },
     {
-      "name": "Гагик Нерсисян",
-      "sales": 34000,
+      "name": "Магомедов Саид",
+      "sales": 36000,
       "count": 1
     },
     {
-      "name": "Слава Блэк",
-      "sales": 30400,
-      "count": 3
+      "name": "Норайр",
+      "sales": 29400,
+      "count": 8
     },
     {
       "name": "Куветов",
       "sales": 20500,
       "count": 4
-    },
-    {
-      "name": "Норайр",
-      "sales": 16600,
-      "count": 6
-    },
-    {
-      "name": "Осипян",
-      "sales": 16000,
-      "count": 6
     },
     {
       "name": "Амигос",
@@ -90,13 +105,20 @@
       "count": 1
     }
   ],
-  "logicVersion": "dec-07-partners-17groups-v2",
-  "elapsedDays": 6,
+  "logicVersion": "dec-09-partners-20groups-v3",
+  "elapsedDays": 8,
   "daysInMonth": 31,
   "sourceReconciliation": {
-    "previousSourceRows": 28,
-    "newSourceRows": 115,
-    "priorMonthUnchanged": true,
-    "withdrawalCountZero": true
+    "previousSourceRows": 115,
+    "newSourceRows": 172,
+    "newRows": 57,
+    "newPartnerGroups": [
+      "Вася Царицыно",
+      "Влад Ом",
+      "Магомедов Саид"
+    ],
+    "previousAliasesPreserved": true,
+    "withdrawalCountZero": true,
+    "priorMonthsUnchanged": true
   }
 }
