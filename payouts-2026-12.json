@@ -25,7 +25,7 @@
       "count": 1,
       "sales": 3000,
       "payout": 300,
-      "provisional": true
+      "provisional": false
     }
   ],
   "details": [
@@ -108,7 +108,8 @@
       "sales": 3000,
       "rate": 10,
       "payout": 300,
-      "provisional": true
+      "provisional": false,
+      "payoutRule": "same_as_babich"
     },
     {
       "date": "09.12.2026",
@@ -121,7 +122,7 @@
   ],
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
-  "logicVersion": "dec-10-081930-cpo-11-sales-v5",
+  "logicVersion": "dec-10-umbra-confirmed-babich-pay-v6",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -132,7 +133,8 @@
     "cleanExclusionMarker": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
     "cleanExclusionByBuyer": false,
     "oldPartnerNameExclusionDisabled": true,
-    "cpoPayoutLogicUnchanged": true
+    "cpoPayoutLogicUnchanged": true,
+    "Умбра Илларион Андреевич": "Сотрудник ЦПО; 10% до 10 000 ₽ включительно, 5% свыше 10 000 ₽; бонус Кулемину 2% при продаже 10 000–500 000 ₽ (строго более 10 000), 3% от 500 000 ₽, 0% до 10 000 ₽. Бонус отдельно, не новая продажа."
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
@@ -141,9 +143,56 @@
     "newCpoDeals": 3,
     "newCpoRevenue": 10000,
     "newPayout": 1000,
-    "provisionalPayout": 300,
-    "provisionalManager": "Умбра Илларион Андреевич",
+    "provisionalPayout": 0,
+    "provisionalManager": null,
     "previousCpoPayoutUnchanged": true,
-    "personalCounterpartyRulesPreserved": true
+    "personalCounterpartyRulesPreserved": true,
+    "umbraConfirmed": true,
+    "umbraRateRule": "same as Babich"
+  },
+  "bonusRulesByManager": {
+    "Умбра Илларион Андреевич": {
+      "manager": "Умбра Илларион Андреевич",
+      "direction": "ЦПО",
+      "sameAs": "Бабич Александр Алексеевич",
+      "managerRateBands": [
+        {
+          "min": 0,
+          "max": 10000,
+          "inclusiveMax": true,
+          "ratePct": 10
+        },
+        {
+          "minExclusive": 10000,
+          "maxExclusive": 500000,
+          "ratePct": 5
+        },
+        {
+          "min": 500000,
+          "ratePct": 5
+        }
+      ],
+      "kuleminBonusBands": [
+        {
+          "min": 0,
+          "max": 10000,
+          "inclusiveMax": true,
+          "ratePct": 0
+        },
+        {
+          "minExclusive": 10000,
+          "maxExclusive": 500000,
+          "ratePct": 2
+        },
+        {
+          "min": 500000,
+          "ratePct": 3
+        }
+      ],
+      "kuleminBonusCountsAsSale": false,
+      "bonusSourceManager": "Умбра Илларион Андреевич",
+      "effectiveFrom": "2026-12-01",
+      "confirmed": true
+    }
   }
 }

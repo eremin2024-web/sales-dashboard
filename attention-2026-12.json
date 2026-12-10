@@ -13,7 +13,8 @@
       "Назаров Дмитрий Александрович",
       "Филимонова Анастасия Вячеславовна",
       "Хасянов Илсаф Ханнянович",
-      "Хусеинов Руфат Рафекович"
+      "Хусеинов Руфат Рафекович",
+      "Умбра Илларион Андреевич"
     ],
     "statusColumnPresent": false,
     "returnMarkerNonSale": true,
@@ -22,9 +23,9 @@
   },
   "summary": {
     "rowsWithAttention": 59,
-    "signals": 61,
-    "checksOk": 4,
-    "checksWarning": 4
+    "signals": 59,
+    "checksOk": 6,
+    "checksWarning": 2
   },
   "checks": {
     "low_margin": {
@@ -44,13 +45,13 @@
     },
     "unknown_responsible": {
       "label": "Неизвестный ответственный",
-      "count": 1,
-      "state": "warning"
+      "count": 0,
+      "state": "ok"
     },
     "new_manager": {
       "label": "Новый менеджер",
-      "count": 1,
-      "state": "warning"
+      "count": 0,
+      "state": "ok"
     },
     "duplicate": {
       "label": "Возможный дубль",
@@ -1133,16 +1134,8 @@
       "comment": "не собирать, тест",
       "issues": [
         {
-          "type": "unknown_responsible",
-          "label": "Неизвестный ответственный — проверить статус менеджера и тестовый комментарий"
-        },
-        {
-          "type": "new_manager",
-          "label": "Новый ответственный Умбра — предварительное начисление 300 ₽"
-        },
-        {
           "type": "review_note",
-          "label": "Комментарий «не собирать, тест» требует проверки"
+          "label": "Комментарий «не собирать, тест» требует проверки (Умбра подтверждён как сотрудник ЦПО)"
         }
       ]
     },
@@ -1204,7 +1197,7 @@
       ]
     }
   ],
-  "logicVersion": "dec-10-081930-56lowmargin-and-unknown-v5",
+  "logicVersion": "dec-10-umbra-known-employee-test-only-v6",
   "sourceReconciliation": {
     "previousRows": 172,
     "newRows": 25,
@@ -1214,9 +1207,11 @@
       "7738889",
       "6449009"
     ],
-    "unknownResponsible": "Умбра Илларион Андреевич",
+    "unknownResponsible": null,
     "testCommentReview": true,
     "cleanMarkerHits": 0,
-    "priorMonthsUnchanged": true
+    "priorMonthsUnchanged": true,
+    "umbraConfirmedCpo": true,
+    "umbraPaySameAsBabich": true
   }
 }

@@ -577,7 +577,7 @@
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-10-081930-197rows-194sales-v5",
+  "logicVersion": "dec-10-umbra-confirmed-cpo-v6",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -596,7 +596,8 @@
       "Продажи Кулемина, соответствующие прежним личным продажам Еремина за 1–15 октября, — Личные продажи в общих данных; покупатель может быть «Продажи айфон» или контрагентом.",
       "Существующие продажи Кулемина по ЦПО, включая обычные продажи покупателям, — ЦПО без изменения классификации, выплат и ставок.",
       "Асад Портация и Слава Блэк Портация не образуют отдельного направления; в общих данных это личные продажи ответственного, в чистых исключаются; выплаты ЦПО за них не начисляются.",
-      "Исторические продажи до 01.11.2026 не переименовывать и не изменять."
+      "Исторические продажи до 01.11.2026 не переименовывать и не изменять.",
+      "Умбра Илларион Андреевич — сотрудник ЦПО, начисления и бонус Кулемину по правилам Бабича; до 10 000 ₽ включительно 10% сотруднику и 0% Кулемину, 10 000–500 000 ₽ (строго свыше 10 000) 5% сотруднику и 2% Кулемину, от 500 000 ₽ 5% сотруднику и 3% Кулемину. Не дублировать продажу бонусом."
     ],
     "existingCpoKuleminPreserved": true,
     "cpoPayoutRulesPreserved": true,
@@ -619,7 +620,50 @@
     "excludedFromCleanWhenCommentContainsMarker": true,
     "nonSaleReturnRulesPreserved": true,
     "cleanExclusionMatchCount": 0,
-    "cleanCommentNormalization": "Свернуть повторяющиеся пробелы; искать фразу без учёта регистра; допускается другой текст вокруг фразы"
+    "cleanCommentNormalization": "Свернуть повторяющиеся пробелы; искать фразу без учёта регистра; допускается другой текст вокруг фразы",
+    "umbra": {
+      "manager": "Умбра Илларион Андреевич",
+      "direction": "ЦПО",
+      "sameAs": "Бабич Александр Алексеевич",
+      "managerRateBands": [
+        {
+          "min": 0,
+          "max": 10000,
+          "inclusiveMax": true,
+          "ratePct": 10
+        },
+        {
+          "minExclusive": 10000,
+          "maxExclusive": 500000,
+          "ratePct": 5
+        },
+        {
+          "min": 500000,
+          "ratePct": 5
+        }
+      ],
+      "kuleminBonusBands": [
+        {
+          "min": 0,
+          "max": 10000,
+          "inclusiveMax": true,
+          "ratePct": 0
+        },
+        {
+          "minExclusive": 10000,
+          "maxExclusive": 500000,
+          "ratePct": 2
+        },
+        {
+          "min": 500000,
+          "ratePct": 3
+        }
+      ],
+      "kuleminBonusCountsAsSale": false,
+      "bonusSourceManager": "Умбра Илларион Андреевич",
+      "effectiveFrom": "2026-12-01",
+      "confirmed": true
+    }
   },
   "cleanSalesRule": {
     "effectiveFrom": "2026-11-01",
@@ -648,9 +692,10 @@
     "novemberUnchanged": true,
     "cleanMarkerExclusions": 0,
     "monthlyPlanProvisional": true,
-    "unknownResponsible": "Умбра Илларион Андреевич",
-    "provisionalCpoPayout": 300,
-    "oneNewTestComment": "не собирать, тест"
+    "oneNewTestComment": "не собирать, тест",
+    "umbraConfirmedCpo": true,
+    "umbraRateRule": "same as Babich",
+    "umbraPayout": 300
   },
   "cleanSalesDerivation": {
     "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
