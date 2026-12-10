@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "label": "Декабрь 2026",
-  "asOf": "09.12.2026",
+  "asOf": "10.12.2026",
   "comparisonLabel": "Ноябрь 2026 (полный месяц); декабрь по 8 дням, прогноз 31 день",
   "elapsedDays": 8,
   "daysInMonth": 31,
@@ -1437,7 +1437,7 @@
       "excludedFromClean": false
     }
   ],
-  "logicVersion": "dec-09-december-matrix-v3",
+  "logicVersion": "dec-10-matrix-revalidated-v4",
   "cleanExclusionRule": {
     "sourceColumn": "Комментарий",
     "containsText": "НЕ СЧИТАТЬ В ЧИСТЫЕ ПРОДАЖИ",
@@ -1445,12 +1445,12 @@
     "markerHitsInCurrentDecemberFile": 0
   },
   "sourceReconciliation": {
-    "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
-    "previousSourceRows": 115,
-    "newSourceRows": 172,
-    "newRows": 57,
-    "activePartnerGroups": 20,
-    "novemberComparisonsUnchanged": true,
-    "zeroMarginExcelBlankHandled": true
+    "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
+    "previousSourceRows": 172,
+    "currentSourceRows": 172,
+    "addedRows": 0,
+    "removedRows": 0,
+    "partnerTotalsUnchanged": true,
+    "NovemberComparisonsUnchanged": true
   }
 }

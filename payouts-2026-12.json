@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "label": "Декабрь 2026",
-  "updated": "09.12.2026",
+  "updated": "10.12.2026",
   "summary": {
     "count": 8,
     "sales": 32900,
@@ -88,8 +88,8 @@
     }
   ],
   "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
-  "logicVersion": "dec-09-cpo-eight-sales-v3",
+  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
+  "logicVersion": "dec-10-2026-eight-cpo-sales-preserved-v4",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -104,15 +104,12 @@
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
-    "previousSourceRows": 115,
-    "newSourceRows": 172,
-    "unchangedPreviousRows": 115,
-    "newCpoDeals": 1,
-    "newCpoRevenue": 3000,
-    "newCpoPayout": 300,
-    "octoberRatesPreserved": true,
-    "babichRulesUnchanged": true,
-    "filimonovaAndKuleminBonusPoliciesUnchanged": true,
-    "priorMonthsUnchanged": true
+    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
+    "previousRows": 172,
+    "newRows": 0,
+    "removedRows": 0,
+    "payoutUnchanged": true,
+    "AmigosPersonalClassificationPreserved": true,
+    "OctoberRatesUnchanged": true
   }
 }

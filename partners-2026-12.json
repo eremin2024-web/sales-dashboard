@@ -1,8 +1,8 @@
 {
-  "updated": "09.12.2026",
+  "updated": "10.12.2026",
   "month": "2026-12",
   "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
+  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
   "partners": [
     {
       "name": "Асад",
@@ -105,20 +105,15 @@
       "count": 1
     }
   ],
-  "logicVersion": "dec-09-partners-20groups-v3",
+  "logicVersion": "dec-10-partners-unchanged-v4",
   "elapsedDays": 8,
   "daysInMonth": 31,
   "sourceReconciliation": {
-    "previousSourceRows": 115,
-    "newSourceRows": 172,
-    "newRows": 57,
-    "newPartnerGroups": [
-      "Вася Царицыно",
-      "Влад Ом",
-      "Магомедов Саид"
-    ],
-    "previousAliasesPreserved": true,
-    "withdrawalCountZero": true,
+    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
+    "previousRows": 172,
+    "addedRows": 0,
+    "removedRows": 0,
+    "partnerRevenueUnchanged": true,
     "priorMonthsUnchanged": true
   }
 }

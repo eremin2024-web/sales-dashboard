@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "updated": "09.12.2026",
+  "updated": "10.12.2026",
   "lastSale": "08.12.2026",
   "sales": 1978140,
-  "margin": 1466252.77,
-  "profitability": 74.12280071177976,
+  "margin": 1393327.98,
+  "profitability": 70.43626740271164,
   "salesCount": 171,
   "averageCheck": 11568.070175438597,
   "directions": [
@@ -12,9 +12,9 @@
       "name": "Личные продажи",
       "plan": 3618274,
       "fact": 1842600,
-      "margin": 1368796.15,
+      "margin": 1296471.36,
       "count": 154,
-      "profitability": 74.28612558341473,
+      "profitability": 70.36097688049496,
       "averageCheck": 11964.935064935065,
       "share": 93.1481088295065,
       "completion": 50.924833221585764,
@@ -24,9 +24,9 @@
       "name": "ЦПО",
       "plan": 673234,
       "fact": 32900,
-      "margin": 29638.83,
+      "margin": 29038.83,
       "count": 8,
-      "profitability": 90.0876291793313,
+      "profitability": 88.26392097264439,
       "averageCheck": 4112.5,
       "share": 1.6631785414581375,
       "completion": 4.886859546606381,
@@ -155,28 +155,33 @@
   "topMasks": [
     {
       "mask": "**********",
-      "count": 53,
-      "sales": 318100
+      "count": 27,
+      "sales": 145700
     },
     {
       "mask": "***AAAA***",
-      "count": 9,
-      "sales": 34800
+      "count": 12,
+      "sales": 39600
     },
     {
       "mask": "***AAA****",
-      "count": 9,
-      "sales": 15640
-    },
-    {
-      "mask": "******ABAB",
-      "count": 7,
-      "sales": 13200
+      "count": 12,
+      "sales": 21040
     },
     {
       "mask": "******0A0A",
-      "count": 6,
-      "sales": 13200
+      "count": 8,
+      "sales": 16200
+    },
+    {
+      "mask": "******ABAB",
+      "count": 8,
+      "sales": 14400
+    },
+    {
+      "mask": "***AAAA*A*",
+      "count": 7,
+      "sales": 10500
     },
     {
       "mask": "***AAABBCC",
@@ -184,9 +189,9 @@
       "sales": 20200
     },
     {
-      "mask": "***AAAA*A*",
+      "mask": "******ABBA",
       "count": 5,
-      "sales": 7500
+      "sales": 6900
     },
     {
       "mask": "*****77777",
@@ -197,16 +202,11 @@
       "mask": "***00000BC",
       "count": 4,
       "sales": 156000
-    },
-    {
-      "mask": "******AAA*",
-      "count": 4,
-      "sales": 20900
     }
   ],
   "topSubMasks": [
     {
-      "submask": "***6277777",
+      "submask": "***1411111",
       "count": 1,
       "sales": 80000
     },
@@ -226,12 +226,12 @@
       "sales": 80000
     },
     {
-      "submask": "***9999636",
+      "submask": "***6277777",
       "count": 1,
       "sales": 80000
     },
     {
-      "submask": "***1411111",
+      "submask": "***9999636",
       "count": 1,
       "sales": 80000
     },
@@ -241,17 +241,17 @@
       "sales": 77000
     },
     {
-      "submask": "***6655555",
-      "count": 1,
-      "sales": 70000
-    },
-    {
       "submask": "***0188888",
       "count": 1,
       "sales": 70000
     },
     {
       "submask": "***1955555",
+      "count": 1,
+      "sales": 70000
+    },
+    {
+      "submask": "***6655555",
       "count": 1,
       "sales": 70000
     }
@@ -570,9 +570,9 @@
     "gap": 3077058.5
   },
   "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
+  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-09-172rows-171sales-v3",
+  "logicVersion": "dec-10-172same-rows-margin-reconciled-v4",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -629,34 +629,28 @@
     "matchMode": "contains"
   },
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261207-063444).xlsx",
-    "previousRows": 115,
-    "unchangedRows": 115,
-    "newRows": 57,
-    "addedRevenue": 711540,
-    "addedMargin": 548642.66,
-    "addedCount": 57,
-    "withdrawals": 1,
-    "withdrawalRevenue": 1000,
-    "withdrawalMargin": -2000,
-    "withdrawalExcludedFromCount": true,
-    "zeroMarginExcelBlank": {
-      "row": 142,
-      "phone": "9680400303",
-      "amount": 1500,
-      "cost": 1500,
-      "derivedMargin": 0
-    },
+    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
+    "previousRows": 172,
+    "currentRows": 172,
+    "addedRows": 0,
+    "removedRows": 0,
+    "revenueChange": 0,
+    "countChange": 0,
+    "marginCorrection": -72924.79,
+    "correctedMargin": 1393327.98,
+    "verification": "Маржа сверена построчно с суммой продажи минус себестоимость; одна пустая маржа в Excel равна 0.",
+    "historicalMonthsUnchanged": true,
+    "personalAmigosClassificationPreserved": true,
+    "oneWithdrawalCountZero": true,
     "cleanMarkerExclusions": 0,
-    "monthlyPlanProvisional": true,
-    "priorMonthsUnchanged": true
+    "monthlyPlanProvisional": true
   },
   "cleanSalesDerivation": {
-    "sourceFile": "Исходник для дашборда(20261209-070619).xlsx",
+    "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
     "rowsChecked": 172,
     "rowsExcludedByCommentMarker": 0,
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
-    "note": "172 операций за 1–8 декабря: 171 продажа, один вывод собственного номера на 1000 ₽ в выручке и -2000 ₽ маржи при нулевом количестве; строка Excel 142 имеет пустую маржу, вычислена 0 ₽."
+    "note": "172 прежние операции, без новых продаж; исправлена ошибочная суммарная маржа, подтверждено 1 393 327,98 ₽. Один вывод собственного номера не считается продажей, 1 пустая маржа = 0 ₽."
   }
 }
