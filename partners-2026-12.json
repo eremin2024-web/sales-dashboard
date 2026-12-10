@@ -1,18 +1,18 @@
 {
   "updated": "10.12.2026",
   "month": "2026-12",
-  "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
+  "sourceRows": 197,
+  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "partners": [
     {
       "name": "Асад",
-      "sales": 653300,
-      "count": 63
+      "sales": 718300,
+      "count": 64
     },
     {
       "name": "Зайпула",
-      "sales": 320000,
-      "count": 4
+      "sales": 640000,
+      "count": 8
     },
     {
       "name": "Вася Царицыно",
@@ -21,8 +21,8 @@
     },
     {
       "name": "ВипСторе",
-      "sales": 80000,
-      "count": 1
+      "sales": 88000,
+      "count": 2
     },
     {
       "name": "Григорий Люкснамберс",
@@ -35,24 +35,24 @@
       "count": 3
     },
     {
+      "name": "Слава Блэк",
+      "sales": 63100,
+      "count": 30
+    },
+    {
       "name": "Влад Ом",
       "sales": 55000,
       "count": 1
     },
     {
-      "name": "Слава Блэк",
-      "sales": 49600,
-      "count": 19
+      "name": "Осипян",
+      "sales": 46300,
+      "count": 11
     },
     {
       "name": "Василий Неловкин",
       "sales": 46000,
       "count": 1
-    },
-    {
-      "name": "Осипян",
-      "sales": 44100,
-      "count": 10
     },
     {
       "name": "Олеся Зюзина",
@@ -71,8 +71,8 @@
     },
     {
       "name": "Куветов",
-      "sales": 20500,
-      "count": 4
+      "sales": 24300,
+      "count": 5
     },
     {
       "name": "Амигос",
@@ -103,17 +103,25 @@
       "name": "Сидаков Ринат",
       "sales": 2500,
       "count": 1
+    },
+    {
+      "name": "Алаудинов",
+      "sales": 2200,
+      "count": 1
     }
   ],
-  "logicVersion": "dec-10-partners-unchanged-v4",
-  "elapsedDays": 8,
+  "logicVersion": "dec-10-081930-partners-v5",
+  "elapsedDays": 9,
   "daysInMonth": 31,
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
     "previousRows": 172,
-    "addedRows": 0,
-    "removedRows": 0,
-    "partnerRevenueUnchanged": true,
-    "priorMonthsUnchanged": true
+    "newRows": 25,
+    "partnerAliases": [
+      "Сулиман Алаудинов → Алаудинов",
+      "Гагик Нерсисян 1063301-6854 → Гагик Нерсисян",
+      "ВипНомер95 → Випномер95"
+    ],
+    "withdrawalsExcludedFromPartnerCount": true,
+    "previousMonthsUnchanged": true
   }
 }

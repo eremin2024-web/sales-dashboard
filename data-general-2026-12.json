@@ -1,36 +1,36 @@
 {
   "month": "2026-12",
   "updated": "10.12.2026",
-  "lastSale": "08.12.2026",
-  "sales": 1978140,
-  "margin": 1393327.98,
-  "profitability": 70.43626740271164,
-  "salesCount": 171,
-  "averageCheck": 11568.070175438597,
+  "lastSale": "09.12.2026",
+  "sales": 2404840,
+  "margin": 1620377.51,
+  "profitability": 67.37984689210093,
+  "salesCount": 194,
+  "averageCheck": 12396.082474226803,
   "directions": [
     {
       "name": "Личные продажи",
       "plan": 3618274,
-      "fact": 1842600,
-      "margin": 1296471.36,
-      "count": 154,
-      "profitability": 70.36097688049496,
-      "averageCheck": 11964.935064935065,
-      "share": 93.1481088295065,
-      "completion": 50.924833221585764,
-      "remaining": 1775674
+      "fact": 2259300,
+      "margin": 1515028.1,
+      "count": 174,
+      "profitability": 67.0574115876599,
+      "averageCheck": 12984.48275862069,
+      "share": 93.94803812311838,
+      "completion": 62.44137398107495,
+      "remaining": 1358974
     },
     {
       "name": "ЦПО",
       "plan": 673234,
-      "fact": 32900,
-      "margin": 29038.83,
-      "count": 8,
-      "profitability": 88.26392097264439,
-      "averageCheck": 4112.5,
-      "share": 1.6631785414581375,
-      "completion": 4.886859546606381,
-      "remaining": 640334
+      "fact": 42900,
+      "margin": 37531.62,
+      "count": 11,
+      "profitability": 87.48629370629372,
+      "averageCheck": 3900,
+      "share": 1.783902463365546,
+      "completion": 6.372227189951785,
+      "remaining": 630334
     },
     {
       "name": "Приложение",
@@ -40,26 +40,26 @@
       "count": 9,
       "profitability": 66.07345089633671,
       "averageCheck": 11404.444444444445,
-      "share": 5.188712629035357,
+      "share": 4.268059413516076,
       "completion": 34.59083464206035,
       "remaining": 194086
     }
   ],
   "bestPartner": {
     "name": "Асад",
-    "sales": 653300,
-    "count": 63
+    "sales": 718300,
+    "count": 64
   },
   "topPartners": [
     {
       "name": "Асад",
-      "sales": 653300,
-      "count": 63
+      "sales": 718300,
+      "count": 64
     },
     {
       "name": "Зайпула",
-      "sales": 320000,
-      "count": 4
+      "sales": 640000,
+      "count": 8
     },
     {
       "name": "Вася Царицыно",
@@ -68,8 +68,8 @@
     },
     {
       "name": "ВипСторе",
-      "sales": 80000,
-      "count": 1
+      "sales": 88000,
+      "count": 2
     },
     {
       "name": "Григорий Люкснамберс",
@@ -82,24 +82,24 @@
       "count": 3
     },
     {
+      "name": "Слава Блэк",
+      "sales": 63100,
+      "count": 30
+    },
+    {
       "name": "Влад Ом",
       "sales": 55000,
       "count": 1
     },
     {
-      "name": "Слава Блэк",
-      "sales": 49600,
-      "count": 19
+      "name": "Осипян",
+      "sales": 46300,
+      "count": 11
     },
     {
       "name": "Василий Неловкин",
       "sales": 46000,
       "count": 1
-    },
-    {
-      "name": "Осипян",
-      "sales": 44100,
-      "count": 10
     },
     {
       "name": "Олеся Зюзина",
@@ -118,8 +118,8 @@
     },
     {
       "name": "Куветов",
-      "sales": 20500,
-      "count": 4
+      "sales": 24300,
+      "count": 5
     },
     {
       "name": "Амигос",
@@ -150,23 +150,33 @@
       "name": "Сидаков Ринат",
       "sales": 2500,
       "count": 1
+    },
+    {
+      "name": "Алаудинов",
+      "sales": 2200,
+      "count": 1
     }
   ],
   "topMasks": [
     {
       "mask": "**********",
-      "count": 27,
-      "sales": 145700
+      "count": 38,
+      "sales": 165300
     },
     {
       "mask": "***AAAA***",
-      "count": 12,
-      "sales": 39600
+      "count": 14,
+      "sales": 43000
     },
     {
       "mask": "***AAA****",
       "count": 12,
       "sales": 21040
+    },
+    {
+      "mask": "*****77777",
+      "count": 8,
+      "sales": 640000
     },
     {
       "mask": "******0A0A",
@@ -192,11 +202,6 @@
       "mask": "******ABBA",
       "count": 5,
       "sales": 6900
-    },
-    {
-      "mask": "*****77777",
-      "count": 4,
-      "sales": 320000
     },
     {
       "mask": "***00000BC",
@@ -323,11 +328,11 @@
     },
     {
       "date": "09.12.2026",
-      "personal": 0,
-      "cpo": 0,
+      "personal": 416700,
+      "cpo": 10000,
       "app": 0,
-      "total": 0,
-      "count": 0
+      "total": 426700,
+      "count": 23
     },
     {
       "date": "10.12.2026",
@@ -527,9 +532,9 @@
     },
     {
       "day": "Среда",
-      "sales": 89000,
-      "count": 3,
-      "averageCheck": 29666.666666666668
+      "sales": 515700,
+      "count": 26,
+      "averageCheck": 19834.615384615383
     },
     {
       "day": "Четверг",
@@ -552,27 +557,27 @@
   ],
   "daily": {
     "todaySales": 0,
-    "yesterdaySales": 136200,
+    "yesterdaySales": 426700,
     "change": -100,
-    "averageDaily": 247267.5,
+    "averageDaily": 267204.44444444444,
     "bestDaySales": 691200,
     "bestDayDate": "05.12.2026",
-    "neededPerDay": 113482.34782608696,
-    "daysLeft": 23,
-    "planCompletion": 43.11331985247483,
-    "remaining": 2610094
+    "neededPerDay": 99245.18181818182,
+    "daysLeft": 22,
+    "planCompletion": 52.41319427038813,
+    "remaining": 2183394
   },
   "forecast": {
-    "month": 7665292.5,
-    "completion": 167.06411442833996,
-    "pace": 167.06411442833996,
-    "deviation": 67.06411442833996,
-    "gap": 3077058.5
+    "month": 8283337.777777778,
+    "completion": 180.53433582022578,
+    "pace": 180.53433582022578,
+    "deviation": 80.53433582022578,
+    "gap": 3695103.777777778
   },
-  "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
+  "sourceRows": 197,
+  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-10-172same-rows-margin-reconciled-v4",
+  "logicVersion": "dec-10-081930-197rows-194sales-v5",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -629,28 +634,30 @@
     "matchMode": "contains"
   },
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
+    "previousFile": "Исходник для дашборда(20261210-074525).xlsx",
     "previousRows": 172,
-    "currentRows": 172,
-    "addedRows": 0,
-    "removedRows": 0,
-    "revenueChange": 0,
-    "countChange": 0,
-    "marginCorrection": -72924.79,
-    "correctedMargin": 1393327.98,
-    "verification": "Маржа сверена построчно с суммой продажи минус себестоимость; одна пустая маржа в Excel равна 0.",
-    "historicalMonthsUnchanged": true,
-    "personalAmigosClassificationPreserved": true,
-    "oneWithdrawalCountZero": true,
+    "unchangedRows": 172,
+    "newRows": 25,
+    "addedRevenue": 426700,
+    "addedMargin": 227049.53,
+    "addedCount": 23,
+    "withdrawals": 3,
+    "withdrawalsTotalRevenue": 3000,
+    "withdrawalsExcludedFromCount": true,
+    "withdrawalsNegativeMargin": -43125,
+    "novemberUnchanged": true,
     "cleanMarkerExclusions": 0,
-    "monthlyPlanProvisional": true
+    "monthlyPlanProvisional": true,
+    "unknownResponsible": "Умбра Илларион Андреевич",
+    "provisionalCpoPayout": 300,
+    "oneNewTestComment": "не собирать, тест"
   },
   "cleanSalesDerivation": {
-    "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
-    "rowsChecked": 172,
+    "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
+    "rowsChecked": 197,
     "rowsExcludedByCommentMarker": 0,
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
-    "note": "172 прежние операции, без новых продаж; исправлена ошибочная суммарная маржа, подтверждено 1 393 327,98 ₽. Один вывод собственного номера не считается продажей, 1 пустая маржа = 0 ₽."
+    "note": "197 операций; 194 продажи, 3 вывода собственных номеров. Новая строка с комментарием 'не собирать, тест' входит в общие и чистые продажи, потому что нет точного маркера исключения."
   }
 }

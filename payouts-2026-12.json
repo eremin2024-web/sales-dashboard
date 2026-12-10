@@ -3,22 +3,29 @@
   "label": "Декабрь 2026",
   "updated": "10.12.2026",
   "summary": {
-    "count": 8,
-    "sales": 32900,
-    "payout": 3290
+    "count": 11,
+    "sales": 42900,
+    "payout": 4290
   },
   "managers": [
     {
       "name": "Хасянов Илсаф Ханнянович",
-      "count": 5,
-      "sales": 23300,
-      "payout": 2330
+      "count": 7,
+      "sales": 30300,
+      "payout": 3030
     },
     {
       "name": "Бабич Александр Алексеевич",
       "count": 3,
       "sales": 9600,
       "payout": 960
+    },
+    {
+      "name": "Умбра Илларион Андреевич",
+      "count": 1,
+      "sales": 3000,
+      "payout": 300,
+      "provisional": true
     }
   ],
   "details": [
@@ -85,11 +92,36 @@
       "sales": 3000,
       "rate": 10,
       "payout": 300
+    },
+    {
+      "date": "09.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9067445588",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300
+    },
+    {
+      "date": "09.12.2026",
+      "manager": "Умбра Илларион Андреевич",
+      "phone": "9613781010",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300,
+      "provisional": true
+    },
+    {
+      "date": "09.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9808000066",
+      "sales": 4000,
+      "rate": 10,
+      "payout": 400
     }
   ],
-  "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
-  "logicVersion": "dec-10-2026-eight-cpo-sales-preserved-v4",
+  "sourceRows": 197,
+  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
+  "logicVersion": "dec-10-081930-cpo-11-sales-v5",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -104,12 +136,14 @@
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
     "previousRows": 172,
-    "newRows": 0,
-    "removedRows": 0,
-    "payoutUnchanged": true,
-    "AmigosPersonalClassificationPreserved": true,
-    "OctoberRatesUnchanged": true
+    "newRows": 25,
+    "newCpoDeals": 3,
+    "newCpoRevenue": 10000,
+    "newPayout": 1000,
+    "provisionalPayout": 300,
+    "provisionalManager": "Умбра Илларион Андреевич",
+    "previousCpoPayoutUnchanged": true,
+    "personalCounterpartyRulesPreserved": true
   }
 }

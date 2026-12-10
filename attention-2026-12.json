@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
   "updated": "10.12.2026",
-  "sourceRows": 172,
-  "sourceFile": "Исходник для дашборда(20261210-074525).xlsx",
+  "sourceRows": 197,
+  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "rules": {
     "lowMarginProfitabilityBelow": 40,
     "knownResponsibles": [
@@ -21,20 +21,20 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 54,
-    "signals": 54,
-    "checksOk": 6,
-    "checksWarning": 2
+    "rowsWithAttention": 59,
+    "signals": 61,
+    "checksOk": 4,
+    "checksWarning": 4
   },
   "checks": {
     "low_margin": {
       "label": "Низкая маржа < 40%",
-      "count": 52,
+      "count": 56,
       "state": "warning"
     },
     "comment_review": {
       "label": "Комментарии для проверки",
-      "count": 2,
+      "count": 3,
       "state": "warning"
     },
     "empty_phone": {
@@ -44,13 +44,13 @@
     },
     "unknown_responsible": {
       "label": "Неизвестный ответственный",
-      "count": 0,
-      "state": "ok"
+      "count": 1,
+      "state": "warning"
     },
     "new_manager": {
       "label": "Новый менеджер",
-      "count": 0,
-      "state": "ok"
+      "count": 1,
+      "state": "warning"
     },
     "duplicate": {
       "label": "Возможный дубль",
@@ -1099,20 +1099,123 @@
           "label": "Низкая маржа 4%"
         }
       ]
+    },
+    {
+      "row": 174,
+      "date": "09.12.2026",
+      "phone": "9699999595",
+      "amount": 1000,
+      "cost": 13125,
+      "margin": -12125,
+      "profitability": -1212.5,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Григорий Люкснамберс портация",
+      "partner": null,
+      "comment": "Григорий Люкснамберс. вывод собственного номера",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа -1212.5%"
+        }
+      ]
+    },
+    {
+      "row": 184,
+      "date": "09.12.2026",
+      "phone": "9613781010",
+      "amount": 3000,
+      "cost": 607.2,
+      "margin": 2392.8,
+      "profitability": 79.76,
+      "responsible": "Умбра Илларион Андреевич",
+      "buyer": "Частное лицо/рассрочка платежа",
+      "partner": null,
+      "comment": "не собирать, тест",
+      "issues": [
+        {
+          "type": "unknown_responsible",
+          "label": "Неизвестный ответственный — проверить статус менеджера и тестовый комментарий"
+        },
+        {
+          "type": "new_manager",
+          "label": "Новый ответственный Умбра — предварительное начисление 300 ₽"
+        },
+        {
+          "type": "review_note",
+          "label": "Комментарий «не собирать, тест» требует проверки"
+        }
+      ]
+    },
+    {
+      "row": 189,
+      "date": "09.12.2026",
+      "phone": "9637780808",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 195,
+      "date": "09.12.2026",
+      "phone": "9690000424",
+      "amount": 1200,
+      "cost": 1000,
+      "margin": 200,
+      "profitability": 16.67,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Слава Блэк Портация",
+      "partner": "Слава Блэк",
+      "comment": "Слава Блэк.",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа 16.67%"
+        }
+      ]
+    },
+    {
+      "row": 198,
+      "date": "09.12.2026",
+      "phone": "9688177777",
+      "amount": 1000,
+      "cost": 30000,
+      "margin": -29000,
+      "profitability": -2900,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": "Вася Ди-трэйд Царицыно Портация",
+      "partner": null,
+      "comment": "Валентин. вывод собственного номера",
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа -2900%"
+        }
+      ]
     }
   ],
-  "logicVersion": "dec-10-52lowmargin-2shortphone-v4",
+  "logicVersion": "dec-10-081930-56lowmargin-and-unknown-v5",
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261209-070619).xlsx",
-    "sourceRows": 172,
-    "newRows": 0,
-    "removedRows": 0,
-    "lowMarginRecalculatedFromSource": 52,
-    "sevenDigitPhones": [
+    "previousRows": 172,
+    "newRows": 25,
+    "newLowMarginRows": 4,
+    "lowMarginTotal": 56,
+    "shortPhones": [
       "7738889",
       "6449009"
     ],
-    "marginDiscrepancyCorrected": -72924.79,
+    "unknownResponsible": "Умбра Илларион Андреевич",
+    "testCommentReview": true,
     "cleanMarkerHits": 0,
     "priorMonthsUnchanged": true
   }
