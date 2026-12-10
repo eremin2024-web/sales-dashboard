@@ -5,7 +5,7 @@
   "summary": {
     "count": 11,
     "sales": 42900,
-    "payout": 4290
+    "payout": 3990
   },
   "managers": [
     {
@@ -24,7 +24,7 @@
       "name": "Умбра Илларион Андреевич",
       "count": 1,
       "sales": 3000,
-      "payout": 300,
+      "payout": 0,
       "provisional": false
     }
   ],
@@ -107,9 +107,16 @@
       "phone": "9613781010",
       "sales": 3000,
       "rate": 10,
-      "payout": 300,
+      "payout": 0,
       "provisional": false,
-      "payoutRule": "same_as_babich"
+      "payoutRule": "same_as_babich",
+      "calculatedPayoutBeforeExclusion": 300,
+      "payoutExcluded": true,
+      "payoutExclusionReason": "Комментарий: не собирать, тест",
+      "comment": "не собирать, тест",
+      "countsAsSale": true,
+      "countsAsRevenue": true,
+      "kuleminBonusPayout": 0
     },
     {
       "date": "09.12.2026",
@@ -122,7 +129,7 @@
   ],
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
-  "logicVersion": "dec-10-umbra-confirmed-babich-pay-v6",
+  "logicVersion": "dec-10-test-comment-excluded-from-payouts-v7",
   "exclusions": [],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -148,7 +155,10 @@
     "previousCpoPayoutUnchanged": true,
     "personalCounterpartyRulesPreserved": true,
     "umbraConfirmed": true,
-    "umbraRateRule": "same as Babich"
+    "umbraRateRule": "same as Babich",
+    "testCommentExcludedPayout": 300,
+    "testCommentPhone": "9613781010",
+    "testCommentRemainingPayout": 0
   },
   "bonusRulesByManager": {
     "Умбра Илларион Андреевич": {
@@ -194,5 +204,20 @@
       "effectiveFrom": "2026-12-01",
       "confirmed": true
     }
+  },
+  "payoutCommentExclusionRule": {
+    "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
+    "commentField": "Комментарий",
+    "match": "не собирать, тест",
+    "matchRegex": "не\\s+собирать\\s*[,]?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "matchAnywhere": true,
+    "managerPayout": 0,
+    "kuleminBonusPayout": 0,
+    "keepSaleInRevenueAndCount": true,
+    "independentFromCleanSalesMarker": true,
+    "effectiveForCurrentDecemberExport": true,
+    "appliesToAllManagers": true
   }
 }

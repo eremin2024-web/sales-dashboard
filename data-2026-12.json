@@ -577,7 +577,7 @@
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-10-umbra-confirmed-cpo-v6",
+  "logicVersion": "dec-10-test-comment-payout-exclusion-v7",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -695,7 +695,9 @@
     "oneNewTestComment": "не собирать, тест",
     "umbraConfirmedCpo": true,
     "umbraRateRule": "same as Babich",
-    "umbraPayout": 300
+    "umbraPayout": 300,
+    "testCommentNoPayout": true,
+    "testCommentPayoutReduction": 300
   },
   "cleanSalesDerivation": {
     "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
@@ -704,5 +706,20 @@
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
     "note": "197 операций; 194 продажи, 3 вывода собственных номеров. Новая строка с комментарием 'не собирать, тест' входит в общие и чистые продажи, потому что нет точного маркера исключения."
+  },
+  "payoutCommentExclusionRule": {
+    "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
+    "commentField": "Комментарий",
+    "match": "не собирать, тест",
+    "matchRegex": "не\\s+собирать\\s*[,]?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "matchAnywhere": true,
+    "managerPayout": 0,
+    "kuleminBonusPayout": 0,
+    "keepSaleInRevenueAndCount": true,
+    "independentFromCleanSalesMarker": true,
+    "effectiveForCurrentDecemberExport": true,
+    "appliesToAllManagers": true
   }
 }

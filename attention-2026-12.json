@@ -1135,7 +1135,7 @@
       "issues": [
         {
           "type": "review_note",
-          "label": "Комментарий «не собирать, тест» требует проверки (Умбра подтверждён как сотрудник ЦПО)"
+          "label": "Комментарий «не собирать, тест»: выплата 0 ₽; продажа остаётся в статистике"
         }
       ]
     },
@@ -1197,7 +1197,7 @@
       ]
     }
   ],
-  "logicVersion": "dec-10-umbra-known-employee-test-only-v6",
+  "logicVersion": "dec-10-test-comment-payout-exclusion-v7",
   "sourceReconciliation": {
     "previousRows": 172,
     "newRows": 25,
@@ -1213,5 +1213,20 @@
     "priorMonthsUnchanged": true,
     "umbraConfirmedCpo": true,
     "umbraPaySameAsBabich": true
+  },
+  "payoutCommentExclusionRule": {
+    "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
+    "commentField": "Комментарий",
+    "match": "не собирать, тест",
+    "matchRegex": "не\\s+собирать\\s*[,]?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "matchAnywhere": true,
+    "managerPayout": 0,
+    "kuleminBonusPayout": 0,
+    "keepSaleInRevenueAndCount": true,
+    "independentFromCleanSalesMarker": true,
+    "effectiveForCurrentDecemberExport": true,
+    "appliesToAllManagers": true
   }
 }
