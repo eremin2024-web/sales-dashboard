@@ -2,11 +2,11 @@
   "month": "2026-12",
   "updated": "10.12.2026",
   "lastSale": "09.12.2026",
-  "sales": 2404840,
-  "margin": 1620377.51,
-  "profitability": 67.37984689210093,
-  "salesCount": 194,
-  "averageCheck": 12396.082474226803,
+  "sales": 2401840,
+  "margin": 1617984.71,
+  "profitability": 67.36438355594045,
+  "salesCount": 193,
+  "averageCheck": 12444.766839378239,
   "directions": [
     {
       "name": "Личные продажи",
@@ -16,21 +16,21 @@
       "count": 174,
       "profitability": 67.0574115876599,
       "averageCheck": 12984.48275862069,
-      "share": 93.94803812311838,
+      "share": 94.06538320620858,
       "completion": 62.44137398107495,
       "remaining": 1358974
     },
     {
       "name": "ЦПО",
       "plan": 673234,
-      "fact": 42900,
-      "margin": 37531.62,
-      "count": 11,
-      "profitability": 87.48629370629372,
-      "averageCheck": 3900,
-      "share": 1.783902463365546,
-      "completion": 6.372227189951785,
-      "remaining": 630334
+      "fact": 39900,
+      "margin": 35138.82,
+      "count": 10,
+      "profitability": 88.06721804511278,
+      "averageCheck": 3990,
+      "share": 1.6612263930986244,
+      "completion": 5.926616896948164,
+      "remaining": 633334
     },
     {
       "name": "Приложение",
@@ -40,7 +40,7 @@
       "count": 9,
       "profitability": 66.07345089633671,
       "averageCheck": 11404.444444444445,
-      "share": 4.268059413516076,
+      "share": 4.2733904006928025,
       "completion": 34.59083464206035,
       "remaining": 194086
     }
@@ -329,10 +329,10 @@
     {
       "date": "09.12.2026",
       "personal": 416700,
-      "cpo": 10000,
+      "cpo": 7000,
       "app": 0,
-      "total": 426700,
-      "count": 23
+      "total": 423700,
+      "count": 22
     },
     {
       "date": "10.12.2026",
@@ -532,9 +532,9 @@
     },
     {
       "day": "Среда",
-      "sales": 515700,
-      "count": 26,
-      "averageCheck": 19834.615384615383
+      "sales": 512700,
+      "count": 25,
+      "averageCheck": 20508
     },
     {
       "day": "Четверг",
@@ -557,27 +557,27 @@
   ],
   "daily": {
     "todaySales": 0,
-    "yesterdaySales": 426700,
+    "yesterdaySales": 423700,
     "change": -100,
-    "averageDaily": 267204.44444444444,
+    "averageDaily": 266871.1111111111,
     "bestDaySales": 691200,
     "bestDayDate": "05.12.2026",
-    "neededPerDay": 99245.18181818182,
+    "neededPerDay": 99381.54545454546,
     "daysLeft": 22,
-    "planCompletion": 52.41319427038813,
-    "remaining": 2183394
+    "planCompletion": 52.34780963656169,
+    "remaining": 2186394
   },
   "forecast": {
-    "month": 8283337.777777778,
-    "completion": 180.53433582022578,
-    "pace": 180.53433582022578,
-    "deviation": 80.53433582022578,
-    "gap": 3695103.777777778
+    "month": 8273004.444444445,
+    "completion": 180.30912208149027,
+    "pace": 180.30912208149027,
+    "deviation": 80.30912208149027,
+    "gap": 3684770.444444445
   },
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-10-test-comment-payout-exclusion-v7",
+  "logicVersion": "dec-10-test-comment-excluded-from-all-statistics-v8",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -697,7 +697,17 @@
     "umbraRateRule": "same as Babich",
     "umbraPayout": 300,
     "testCommentNoPayout": true,
-    "testCommentPayoutReduction": 300
+    "testCommentPayoutReduction": 300,
+    "testCommentExcludedCompletely": true,
+    "testCommentExcludedRecord": {
+      "date": "09.12.2026",
+      "phone": "9613781010",
+      "responsible": "Умбра Илларион Андреевич",
+      "sales": 3000,
+      "margin": 2392.8,
+      "count": 1,
+      "payout": 300
+    }
   },
   "cleanSalesDerivation": {
     "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
@@ -705,21 +715,60 @@
     "rowsExcludedByCommentMarker": 0,
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
-    "note": "197 операций; 194 продажи, 3 вывода собственных номеров. Новая строка с комментарием 'не собирать, тест' входит в общие и чистые продажи, потому что нет точного маркера исключения."
+    "note": "Из 197 исходных операций одна тестовая Умбры «не собирать, тест» исключена из всех показателей и выплат; три вывода собственных номеров не добавляют количество продаж. Итого 196 учитываемых операций, 193 продажи.",
+    "additionalTestCommentExcludedRows": 1,
+    "additionalTestCommentExcludedRevenue": 3000,
+    "additionalTestCommentExcludedMargin": 2392.8
   },
   "payoutCommentExclusionRule": {
-    "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
-    "commentField": "Комментарий",
-    "match": "не собирать, тест",
-    "matchRegex": "не\\s+собирать\\s*[,]?\\s*тест",
+    "scope": "Все отчёты и выплаты, начиная с декабря 2026",
+    "sourceColumn": "Комментарий",
+    "matchExamples": [
+      "не собирать тест",
+      "не собирать, тест"
+    ],
+    "regex": "не\\s+собирать\\s*,?\\s*тест",
     "caseInsensitive": true,
     "normalizeWhitespace": true,
-    "matchAnywhere": true,
-    "managerPayout": 0,
-    "kuleminBonusPayout": 0,
-    "keepSaleInRevenueAndCount": true,
-    "independentFromCleanSalesMarker": true,
-    "effectiveForCurrentDecemberExport": true,
-    "appliesToAllManagers": true
+    "excludeFromGeneralSales": true,
+    "excludeFromCleanSales": true,
+    "excludeRevenue": true,
+    "excludeMargin": true,
+    "excludeSalesCount": true,
+    "excludeDirections": true,
+    "excludeDaily": true,
+    "excludeForecast": true,
+    "excludeMasks": true,
+    "excludePartners": true,
+    "excludePayout": true,
+    "excludeKuleminBonus": true,
+    "exclusionAppliesToAllManagers": true,
+    "reportExcludedSeparatelyForAudit": true,
+    "keepSaleInRevenueAndCount": false
+  },
+  "testCommentExclusionRule": {
+    "scope": "Все отчёты и выплаты, начиная с декабря 2026",
+    "sourceColumn": "Комментарий",
+    "matchExamples": [
+      "не собирать тест",
+      "не собирать, тест"
+    ],
+    "regex": "не\\s+собирать\\s*,?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "excludeFromGeneralSales": true,
+    "excludeFromCleanSales": true,
+    "excludeRevenue": true,
+    "excludeMargin": true,
+    "excludeSalesCount": true,
+    "excludeDirections": true,
+    "excludeDaily": true,
+    "excludeForecast": true,
+    "excludeMasks": true,
+    "excludePartners": true,
+    "excludePayout": true,
+    "excludeKuleminBonus": true,
+    "exclusionAppliesToAllManagers": true,
+    "reportExcludedSeparatelyForAudit": true
   }
 }

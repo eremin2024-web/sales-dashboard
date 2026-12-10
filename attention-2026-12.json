@@ -22,8 +22,8 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 59,
-    "signals": 59,
+    "rowsWithAttention": 58,
+    "signals": 58,
     "checksOk": 6,
     "checksWarning": 2
   },
@@ -35,7 +35,7 @@
     },
     "comment_review": {
       "label": "Комментарии для проверки",
-      "count": 3,
+      "count": 2,
       "state": "warning"
     },
     "empty_phone": {
@@ -1121,25 +1121,6 @@
       ]
     },
     {
-      "row": 184,
-      "date": "09.12.2026",
-      "phone": "9613781010",
-      "amount": 3000,
-      "cost": 607.2,
-      "margin": 2392.8,
-      "profitability": 79.76,
-      "responsible": "Умбра Илларион Андреевич",
-      "buyer": "Частное лицо/рассрочка платежа",
-      "partner": null,
-      "comment": "не собирать, тест",
-      "issues": [
-        {
-          "type": "review_note",
-          "label": "Комментарий «не собирать, тест»: выплата 0 ₽; продажа остаётся в статистике"
-        }
-      ]
-    },
-    {
       "row": 189,
       "date": "09.12.2026",
       "phone": "9637780808",
@@ -1197,7 +1178,7 @@
       ]
     }
   ],
-  "logicVersion": "dec-10-test-comment-payout-exclusion-v7",
+  "logicVersion": "dec-10-test-comment-audit-only-v8",
   "sourceReconciliation": {
     "previousRows": 172,
     "newRows": 25,
@@ -1212,7 +1193,9 @@
     "cleanMarkerHits": 0,
     "priorMonthsUnchanged": true,
     "umbraConfirmedCpo": true,
-    "umbraPaySameAsBabich": true
+    "umbraPaySameAsBabich": true,
+    "testCommentExcludedFromAllStatistics": true,
+    "testCommentAuditOnly": true
   },
   "payoutCommentExclusionRule": {
     "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
@@ -1228,5 +1211,41 @@
     "independentFromCleanSalesMarker": true,
     "effectiveForCurrentDecemberExport": true,
     "appliesToAllManagers": true
-  }
+  },
+  "testCommentExclusionRule": {
+    "scope": "Все отчёты и выплаты, начиная с декабря 2026",
+    "sourceColumn": "Комментарий",
+    "matchExamples": [
+      "не собирать тест",
+      "не собирать, тест"
+    ],
+    "regex": "не\\s+собирать\\s*,?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "excludeFromGeneralSales": true,
+    "excludeFromCleanSales": true,
+    "excludeRevenue": true,
+    "excludeMargin": true,
+    "excludeSalesCount": true,
+    "excludeDirections": true,
+    "excludeDaily": true,
+    "excludeForecast": true,
+    "excludeMasks": true,
+    "excludePartners": true,
+    "excludePayout": true,
+    "excludeKuleminBonus": true,
+    "exclusionAppliesToAllManagers": true,
+    "reportExcludedSeparatelyForAudit": true
+  },
+  "excludedTestOperations": [
+    {
+      "row": 184,
+      "phone": "9613781010",
+      "comment": "не собирать, тест",
+      "sales": 3000,
+      "margin": 2392.8,
+      "payout": 300,
+      "excludedFromAllStatistics": true
+    }
+  ]
 }

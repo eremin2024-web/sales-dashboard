@@ -3,8 +3,8 @@
   "label": "Декабрь 2026",
   "updated": "10.12.2026",
   "summary": {
-    "count": 11,
-    "sales": 42900,
+    "count": 10,
+    "sales": 39900,
     "payout": 3990
   },
   "managers": [
@@ -19,13 +19,6 @@
       "count": 3,
       "sales": 9600,
       "payout": 960
-    },
-    {
-      "name": "Умбра Илларион Андреевич",
-      "count": 1,
-      "sales": 3000,
-      "payout": 0,
-      "provisional": false
     }
   ],
   "details": [
@@ -103,23 +96,6 @@
     },
     {
       "date": "09.12.2026",
-      "manager": "Умбра Илларион Андреевич",
-      "phone": "9613781010",
-      "sales": 3000,
-      "rate": 10,
-      "payout": 0,
-      "provisional": false,
-      "payoutRule": "same_as_babich",
-      "calculatedPayoutBeforeExclusion": 300,
-      "payoutExcluded": true,
-      "payoutExclusionReason": "Комментарий: не собирать, тест",
-      "comment": "не собирать, тест",
-      "countsAsSale": true,
-      "countsAsRevenue": true,
-      "kuleminBonusPayout": 0
-    },
-    {
-      "date": "09.12.2026",
       "manager": "Хасянов Илсаф Ханнянович",
       "phone": "9808000066",
       "sales": 4000,
@@ -129,8 +105,19 @@
   ],
   "sourceRows": 197,
   "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
-  "logicVersion": "dec-10-test-comment-excluded-from-payouts-v7",
-  "exclusions": [],
+  "logicVersion": "dec-10-test-comment-excluded-from-all-statistics-v8",
+  "exclusions": [
+    {
+      "phone": "9613781010",
+      "responsible": "Умбра Илларион Андреевич",
+      "comment": "не собирать, тест",
+      "excludedSales": 3000,
+      "excludedMargin": 2392.8,
+      "excludedCount": 1,
+      "excludedPayout": 300,
+      "reason": "Тестовая операция полностью исключена из статистики и выплат"
+    }
+  ],
   "classificationRules": {
     "Асад Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
     "Слава Блэк Портация": "Общие личные продажи ответственного (Кулемин / Еремин), исключать из чистых продаж и ЦПО",
@@ -158,7 +145,10 @@
     "umbraRateRule": "same as Babich",
     "testCommentExcludedPayout": 300,
     "testCommentPhone": "9613781010",
-    "testCommentRemainingPayout": 0
+    "testCommentRemainingPayout": 0,
+    "testCommentExcludedFromAllStatistics": true,
+    "testCommentRemovedFromCpoRevenue": 3000,
+    "testCommentRemovedFromCpoCount": 1
   },
   "bonusRulesByManager": {
     "Умбра Илларион Андреевич": {
@@ -206,18 +196,54 @@
     }
   },
   "payoutCommentExclusionRule": {
-    "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
-    "commentField": "Комментарий",
-    "match": "не собирать, тест",
-    "matchRegex": "не\\s+собирать\\s*[,]?\\s*тест",
+    "scope": "Все отчёты и выплаты, начиная с декабря 2026",
+    "sourceColumn": "Комментарий",
+    "matchExamples": [
+      "не собирать тест",
+      "не собирать, тест"
+    ],
+    "regex": "не\\s+собирать\\s*,?\\s*тест",
     "caseInsensitive": true,
     "normalizeWhitespace": true,
-    "matchAnywhere": true,
-    "managerPayout": 0,
-    "kuleminBonusPayout": 0,
-    "keepSaleInRevenueAndCount": true,
-    "independentFromCleanSalesMarker": true,
-    "effectiveForCurrentDecemberExport": true,
-    "appliesToAllManagers": true
+    "excludeFromGeneralSales": true,
+    "excludeFromCleanSales": true,
+    "excludeRevenue": true,
+    "excludeMargin": true,
+    "excludeSalesCount": true,
+    "excludeDirections": true,
+    "excludeDaily": true,
+    "excludeForecast": true,
+    "excludeMasks": true,
+    "excludePartners": true,
+    "excludePayout": true,
+    "excludeKuleminBonus": true,
+    "exclusionAppliesToAllManagers": true,
+    "reportExcludedSeparatelyForAudit": true,
+    "keepSaleInRevenueAndCount": false
+  },
+  "testCommentExclusionRule": {
+    "scope": "Все отчёты и выплаты, начиная с декабря 2026",
+    "sourceColumn": "Комментарий",
+    "matchExamples": [
+      "не собирать тест",
+      "не собирать, тест"
+    ],
+    "regex": "не\\s+собирать\\s*,?\\s*тест",
+    "caseInsensitive": true,
+    "normalizeWhitespace": true,
+    "excludeFromGeneralSales": true,
+    "excludeFromCleanSales": true,
+    "excludeRevenue": true,
+    "excludeMargin": true,
+    "excludeSalesCount": true,
+    "excludeDirections": true,
+    "excludeDaily": true,
+    "excludeForecast": true,
+    "excludeMasks": true,
+    "excludePartners": true,
+    "excludePayout": true,
+    "excludeKuleminBonus": true,
+    "exclusionAppliesToAllManagers": true,
+    "reportExcludedSeparatelyForAudit": true
   }
 }
