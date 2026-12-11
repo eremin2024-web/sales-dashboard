@@ -1,24 +1,30 @@
 {
   "month": "2026-12",
   "label": "Декабрь 2026",
-  "updated": "10.12.2026",
+  "updated": "11.12.2026",
   "summary": {
-    "count": 10,
-    "sales": 39900,
-    "payout": 3990
+    "count": 12,
+    "sales": 45900,
+    "payout": 4590
   },
   "managers": [
     {
       "name": "Хасянов Илсаф Ханнянович",
-      "count": 7,
-      "sales": 30300,
-      "payout": 3030
+      "count": 8,
+      "sales": 33300,
+      "payout": 3330
     },
     {
       "name": "Бабич Александр Алексеевич",
       "count": 3,
       "sales": 9600,
       "payout": 960
+    },
+    {
+      "name": "Кулемин Алексей Александрович",
+      "count": 1,
+      "sales": 3000,
+      "payout": 300
     }
   ],
   "details": [
@@ -28,7 +34,8 @@
       "phone": "9670629399",
       "sales": 3000,
       "rate": 10,
-      "payout": 300
+      "payout": 300,
+      "countsAsSale": true
     },
     {
       "date": "01.12.2026",
@@ -36,7 +43,8 @@
       "phone": "9770779494",
       "sales": 3300,
       "rate": 10,
-      "payout": 330
+      "payout": 330,
+      "countsAsSale": true
     },
     {
       "date": "01.12.2026",
@@ -44,7 +52,8 @@
       "phone": "9005555131",
       "sales": 3000,
       "rate": 10,
-      "payout": 300
+      "payout": 300,
+      "countsAsSale": true
     },
     {
       "date": "03.12.2026",
@@ -52,7 +61,8 @@
       "phone": "7738889",
       "sales": 5300,
       "rate": 10,
-      "payout": 530
+      "payout": 530,
+      "countsAsSale": true
     },
     {
       "date": "03.12.2026",
@@ -60,7 +70,8 @@
       "phone": "9855544454",
       "sales": 9000,
       "rate": 10,
-      "payout": 900
+      "payout": 900,
+      "countsAsSale": true
     },
     {
       "date": "05.12.2026",
@@ -68,7 +79,8 @@
       "phone": "9898919393",
       "sales": 3000,
       "rate": 10,
-      "payout": 300
+      "payout": 300,
+      "countsAsSale": true
     },
     {
       "date": "06.12.2026",
@@ -76,7 +88,8 @@
       "phone": "9959941112",
       "sales": 3300,
       "rate": 10,
-      "payout": 330
+      "payout": 330,
+      "countsAsSale": true
     },
     {
       "date": "07.12.2026",
@@ -84,7 +97,8 @@
       "phone": "9671230303",
       "sales": 3000,
       "rate": 10,
-      "payout": 300
+      "payout": 300,
+      "countsAsSale": true
     },
     {
       "date": "09.12.2026",
@@ -92,7 +106,8 @@
       "phone": "9067445588",
       "sales": 3000,
       "rate": 10,
-      "payout": 300
+      "payout": 300,
+      "countsAsSale": true
     },
     {
       "date": "09.12.2026",
@@ -100,12 +115,31 @@
       "phone": "9808000066",
       "sales": 4000,
       "rate": 10,
-      "payout": 400
+      "payout": 400,
+      "countsAsSale": true
+    },
+    {
+      "date": "10.12.2026",
+      "manager": "Хасянов Илсаф Ханнянович",
+      "phone": "9399000880",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300,
+      "countsAsSale": true
+    },
+    {
+      "date": "10.12.2026",
+      "manager": "Кулемин Алексей Александрович",
+      "phone": "9037732299",
+      "sales": 3000,
+      "rate": 10,
+      "payout": 300,
+      "countsAsSale": true
     }
   ],
-  "sourceRows": 197,
-  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
-  "logicVersion": "dec-10-test-comment-excluded-from-all-statistics-v8",
+  "sourceRows": 212,
+  "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
+  "logicVersion": "dec-11-12cpo-exclude-umbra-test-v9",
   "exclusions": [
     {
       "phone": "9613781010",
@@ -132,23 +166,19 @@
   },
   "personalsExcludedFromCpo": [],
   "sourceReconciliation": {
-    "previousRows": 172,
-    "newRows": 25,
-    "newCpoDeals": 3,
-    "newCpoRevenue": 10000,
-    "newPayout": 1000,
-    "provisionalPayout": 0,
-    "provisionalManager": null,
-    "previousCpoPayoutUnchanged": true,
-    "personalCounterpartyRulesPreserved": true,
-    "umbraConfirmed": true,
-    "umbraRateRule": "same as Babich",
-    "testCommentExcludedPayout": 300,
-    "testCommentPhone": "9613781010",
-    "testCommentRemainingPayout": 0,
-    "testCommentExcludedFromAllStatistics": true,
-    "testCommentRemovedFromCpoRevenue": 3000,
-    "testCommentRemovedFromCpoCount": 1
+    "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
+    "sourceRows": 212,
+    "excludedTestOperations": 1,
+    "excludedUmbraTestSale": 3000,
+    "excludedUmbraPayout": 300,
+    "babichRulesUnchanged": true,
+    "umbraRulesSameAsBabich": true,
+    "newKuleminCpoOrdinarySale": {
+      "phone": "9037732299",
+      "sales": 3000,
+      "payout": 300
+    },
+    "historicalMonthsUnchanged": true
   },
   "bonusRulesByManager": {
     "Умбра Илларион Андреевич": {

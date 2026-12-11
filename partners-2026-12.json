@@ -1,8 +1,8 @@
 {
-  "updated": "10.12.2026",
+  "updated": "11.12.2026",
   "month": "2026-12",
-  "sourceRows": 197,
-  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
+  "sourceRows": 212,
+  "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
   "partners": [
     {
       "name": "Асад",
@@ -25,11 +25,6 @@
       "count": 2
     },
     {
-      "name": "Григорий Люкснамберс",
-      "sales": 71200,
-      "count": 9
-    },
-    {
       "name": "Гагик Нерсисян",
       "sales": 66400,
       "count": 3
@@ -38,6 +33,11 @@
       "name": "Слава Блэк",
       "sales": 63100,
       "count": 30
+    },
+    {
+      "name": "Григорий Люкснамберс",
+      "sales": 62200,
+      "count": 8
     },
     {
       "name": "Влад Ом",
@@ -65,14 +65,19 @@
       "count": 1
     },
     {
+      "name": "Куветов",
+      "sales": 32800,
+      "count": 7
+    },
+    {
       "name": "Норайр",
       "sales": 29400,
       "count": 8
     },
     {
-      "name": "Куветов",
-      "sales": 24300,
-      "count": 5
+      "name": "Rus из ТГ-Умар",
+      "sales": 10000,
+      "count": 4
     },
     {
       "name": "Амигос",
@@ -100,7 +105,17 @@
       "count": 1
     },
     {
+      "name": "Сабир",
+      "sales": 3800,
+      "count": 1
+    },
+    {
       "name": "Сидаков Ринат",
+      "sales": 2500,
+      "count": 1
+    },
+    {
+      "name": "Никита Городилов",
       "sales": 2500,
       "count": 1
     },
@@ -110,18 +125,15 @@
       "count": 1
     }
   ],
-  "logicVersion": "dec-10-081930-partners-v5",
-  "elapsedDays": 9,
+  "logicVersion": "dec-11-24-partners-full-recount-v9",
+  "elapsedDays": 10,
   "daysInMonth": 31,
   "sourceReconciliation": {
-    "previousRows": 172,
-    "newRows": 25,
-    "partnerAliases": [
-      "Сулиман Алаудинов → Алаудинов",
-      "Гагик Нерсисян 1063301-6854 → Гагик Нерсисян",
-      "ВипНомер95 → Випномер95"
-    ],
-    "withdrawalsExcludedFromPartnerCount": true,
-    "previousMonthsUnchanged": true
+    "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
+    "allPartnerSales": 2272100,
+    "distinctPhoneRowsCountedSeparately": true,
+    "oneTestExcluded": true,
+    "priorMonthsUnchanged": true,
+    "withdrawalsNotInPartnerSales": true
   }
 }

@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "updated": "10.12.2026",
-  "sourceRows": 197,
-  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
+  "updated": "11.12.2026",
+  "sourceRows": 212,
+  "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
   "rules": {
     "lowMarginProfitabilityBelow": 40,
     "knownResponsibles": [
@@ -22,15 +22,15 @@
     "cleanExclusionColumn": "Комментарий"
   },
   "summary": {
-    "rowsWithAttention": 58,
-    "signals": 58,
+    "rowsWithAttention": 59,
+    "signals": 59,
     "checksOk": 6,
     "checksWarning": 2
   },
   "checks": {
     "low_margin": {
       "label": "Низкая маржа < 40%",
-      "count": 56,
+      "count": 57,
       "state": "warning"
     },
     "comment_review": {
@@ -118,17 +118,11 @@
       "date": "03.12.2026",
       "phone": "7738889",
       "amount": 5300,
-      "cost": 1,
-      "margin": 5299,
-      "profitability": 99.98,
       "responsible": "Хасянов Илсаф Ханнянович",
-      "buyer": "Частное лицо(1)",
-      "partner": null,
-      "comment": "выход юкасса",
       "issues": [
         {
           "type": "comment_review",
-          "label": "Телефон содержит 7 цифр — проверить формат"
+          "label": "Номер содержит 7 цифр — проверить формат"
         }
       ]
     },
@@ -741,26 +735,20 @@
       ]
     },
     {
-      "row": 108,
+      "row": 107,
       "date": "06.12.2026",
       "phone": "6449009",
       "amount": 9800,
-      "cost": 10,
-      "margin": 9790,
-      "profitability": 99.98,
       "responsible": "Кулемин Алексей Александрович",
-      "buyer": "Асад Портация",
-      "partner": "Асад",
-      "comment": "Асад. Настя",
       "issues": [
         {
           "type": "comment_review",
-          "label": "Телефон содержит 7 цифр — проверить формат"
+          "label": "Номер содержит 7 цифр — проверить формат"
         }
       ]
     },
     {
-      "row": 118,
+      "row": 117,
       "date": "07.12.2026",
       "phone": "9030115151",
       "amount": 1200,
@@ -779,7 +767,7 @@
       ]
     },
     {
-      "row": 119,
+      "row": 118,
       "date": "07.12.2026",
       "phone": "9031232002",
       "amount": 1200,
@@ -798,7 +786,7 @@
       ]
     },
     {
-      "row": 120,
+      "row": 119,
       "date": "07.12.2026",
       "phone": "9060000292",
       "amount": 1200,
@@ -817,7 +805,7 @@
       ]
     },
     {
-      "row": 122,
+      "row": 121,
       "date": "07.12.2026",
       "phone": "9061130006",
       "amount": 1200,
@@ -836,7 +824,7 @@
       ]
     },
     {
-      "row": 124,
+      "row": 123,
       "date": "07.12.2026",
       "phone": "9175750005",
       "amount": 1200,
@@ -855,7 +843,7 @@
       ]
     },
     {
-      "row": 125,
+      "row": 124,
       "date": "07.12.2026",
       "phone": "9320000789",
       "amount": 1200,
@@ -874,7 +862,7 @@
       ]
     },
     {
-      "row": 126,
+      "row": 125,
       "date": "07.12.2026",
       "phone": "9660710007",
       "amount": 1200,
@@ -893,7 +881,7 @@
       ]
     },
     {
-      "row": 127,
+      "row": 126,
       "date": "07.12.2026",
       "phone": "9670776262",
       "amount": 1200,
@@ -912,7 +900,7 @@
       ]
     },
     {
-      "row": 128,
+      "row": 127,
       "date": "07.12.2026",
       "phone": "9671201212",
       "amount": 1200,
@@ -931,7 +919,7 @@
       ]
     },
     {
-      "row": 129,
+      "row": 128,
       "date": "07.12.2026",
       "phone": "9680000282",
       "amount": 1200,
@@ -950,7 +938,7 @@
       ]
     },
     {
-      "row": 130,
+      "row": 129,
       "date": "07.12.2026",
       "phone": "9689220002",
       "amount": 1200,
@@ -969,7 +957,7 @@
       ]
     },
     {
-      "row": 131,
+      "row": 130,
       "date": "07.12.2026",
       "phone": "9690000350",
       "amount": 1200,
@@ -988,7 +976,7 @@
       ]
     },
     {
-      "row": 132,
+      "row": 131,
       "date": "07.12.2026",
       "phone": "9690000713",
       "amount": 1200,
@@ -1007,7 +995,7 @@
       ]
     },
     {
-      "row": 133,
+      "row": 132,
       "date": "07.12.2026",
       "phone": "9690000887",
       "amount": 1200,
@@ -1026,7 +1014,7 @@
       ]
     },
     {
-      "row": 135,
+      "row": 134,
       "date": "07.12.2026",
       "phone": "9954444426",
       "amount": 2200,
@@ -1045,7 +1033,7 @@
       ]
     },
     {
-      "row": 142,
+      "row": 141,
       "date": "07.12.2026",
       "phone": "9680400303",
       "amount": 1500,
@@ -1064,7 +1052,7 @@
       ]
     },
     {
-      "row": 143,
+      "row": 142,
       "date": "07.12.2026",
       "phone": "9688050808",
       "amount": 1500,
@@ -1083,7 +1071,7 @@
       ]
     },
     {
-      "row": 144,
+      "row": 143,
       "date": "07.12.2026",
       "phone": "9690009060",
       "amount": 2500,
@@ -1102,7 +1090,7 @@
       ]
     },
     {
-      "row": 174,
+      "row": 173,
       "date": "09.12.2026",
       "phone": "9699999595",
       "amount": 1000,
@@ -1121,7 +1109,7 @@
       ]
     },
     {
-      "row": 189,
+      "row": 188,
       "date": "09.12.2026",
       "phone": "9637780808",
       "amount": 1200,
@@ -1140,7 +1128,7 @@
       ]
     },
     {
-      "row": 195,
+      "row": 194,
       "date": "09.12.2026",
       "phone": "9690000424",
       "amount": 1200,
@@ -1159,7 +1147,7 @@
       ]
     },
     {
-      "row": 198,
+      "row": 197,
       "date": "09.12.2026",
       "phone": "9688177777",
       "amount": 1000,
@@ -1176,26 +1164,39 @@
           "label": "Низкая маржа -2900%"
         }
       ]
+    },
+    {
+      "row": 205,
+      "date": "10.12.2026",
+      "phone": "9600011011",
+      "amount": 1000,
+      "cost": 3000,
+      "margin": -2000,
+      "profitability": -200,
+      "responsible": "Кулемин Алексей Александрович",
+      "buyer": null,
+      "partner": null,
+      "comment": null,
+      "issues": [
+        {
+          "type": "low_margin",
+          "label": "Низкая маржа -200%"
+        }
+      ]
     }
   ],
-  "logicVersion": "dec-10-test-comment-audit-only-v8",
+  "logicVersion": "dec-11-full-attention-recount-v9",
   "sourceReconciliation": {
-    "previousRows": 172,
-    "newRows": 25,
-    "newLowMarginRows": 4,
-    "lowMarginTotal": 56,
+    "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
+    "sourceRows": 212,
+    "testExcluded": 1,
+    "lowMarginCount": 57,
     "shortPhones": [
       "7738889",
       "6449009"
     ],
-    "unknownResponsible": null,
-    "testCommentReview": true,
-    "cleanMarkerHits": 0,
-    "priorMonthsUnchanged": true,
-    "umbraConfirmedCpo": true,
-    "umbraPaySameAsBabich": true,
-    "testCommentExcludedFromAllStatistics": true,
-    "testCommentAuditOnly": true
+    "noDuplicatePhones": true,
+    "priorMonthsUnchanged": true
   },
   "payoutCommentExclusionRule": {
     "scope": "ЦПО: выплаты менеджерам и бонусы Кулемину",
@@ -1239,12 +1240,13 @@
   },
   "excludedTestOperations": [
     {
-      "row": 184,
+      "row": 183,
       "phone": "9613781010",
-      "comment": "не собирать, тест",
+      "responsible": "Умбра Илларион Андреевич",
       "sales": 3000,
       "margin": 2392.8,
       "payout": 300,
+      "comment": "не собирать, тест",
       "excludedFromAllStatistics": true
     }
   ]

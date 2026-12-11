@@ -1,48 +1,48 @@
 {
   "month": "2026-12",
-  "updated": "10.12.2026",
-  "lastSale": "09.12.2026",
-  "sales": 2401840,
-  "margin": 1617984.71,
-  "profitability": 67.36438355594045,
-  "salesCount": 193,
-  "averageCheck": 12444.766839378239,
+  "updated": "11.12.2026",
+  "lastSale": "10.12.2026",
+  "sales": 2520840,
+  "margin": 1718569.03,
+  "profitability": 68.17445891052189,
+  "salesCount": 207,
+  "averageCheck": 12177.971014492754,
   "directions": [
     {
       "name": "Личные продажи",
       "plan": 3618274,
-      "fact": 2259300,
-      "margin": 1515028.1,
-      "count": 174,
-      "profitability": 67.0574115876599,
-      "averageCheck": 12984.48275862069,
-      "share": 94.06538320620858,
-      "completion": 62.44137398107495,
-      "remaining": 1358974
+      "fact": 2273100,
+      "margin": 1525563.61,
+      "count": 181,
+      "profitability": 67.1137921780828,
+      "averageCheck": 12558.563535911602,
+      "share": 90.17232351121055,
+      "completion": 62.82277129924378,
+      "remaining": 1345174
     },
     {
       "name": "ЦПО",
       "plan": 673234,
-      "fact": 39900,
-      "margin": 35138.82,
-      "count": 10,
-      "profitability": 88.06721804511278,
-      "averageCheck": 3990,
-      "share": 1.6612263930986244,
-      "completion": 5.926616896948164,
-      "remaining": 633334
+      "fact": 45900,
+      "margin": 41138.8,
+      "count": 12,
+      "profitability": 89.62701525054467,
+      "averageCheck": 3825,
+      "share": 1.8208216308849432,
+      "completion": 6.817837482955406,
+      "remaining": 627334
     },
     {
       "name": "Приложение",
       "plan": 296726,
-      "fact": 102640,
-      "margin": 67817.79,
-      "count": 9,
-      "profitability": 66.07345089633671,
-      "averageCheck": 11404.444444444445,
-      "share": 4.2733904006928025,
-      "completion": 34.59083464206035,
-      "remaining": 194086
+      "fact": 201840,
+      "margin": 151866.62,
+      "count": 14,
+      "profitability": 75.24109195402299,
+      "averageCheck": 14417.142857142857,
+      "share": 8.006854857904507,
+      "completion": 68.02235058606256,
+      "remaining": 94886
     }
   ],
   "bestPartner": {
@@ -72,11 +72,6 @@
       "count": 2
     },
     {
-      "name": "Григорий Люкснамберс",
-      "sales": 71200,
-      "count": 9
-    },
-    {
       "name": "Гагик Нерсисян",
       "sales": 66400,
       "count": 3
@@ -85,6 +80,11 @@
       "name": "Слава Блэк",
       "sales": 63100,
       "count": 30
+    },
+    {
+      "name": "Григорий Люкснамберс",
+      "sales": 62200,
+      "count": 8
     },
     {
       "name": "Влад Ом",
@@ -112,14 +112,19 @@
       "count": 1
     },
     {
+      "name": "Куветов",
+      "sales": 32800,
+      "count": 7
+    },
+    {
       "name": "Норайр",
       "sales": 29400,
       "count": 8
     },
     {
-      "name": "Куветов",
-      "sales": 24300,
-      "count": 5
+      "name": "Rus из ТГ-Умар",
+      "sales": 10000,
+      "count": 4
     },
     {
       "name": "Амигос",
@@ -147,7 +152,17 @@
       "count": 1
     },
     {
+      "name": "Сабир",
+      "sales": 3800,
+      "count": 1
+    },
+    {
       "name": "Сидаков Ринат",
+      "sales": 2500,
+      "count": 1
+    },
+    {
+      "name": "Никита Городилов",
       "sales": 2500,
       "count": 1
     },
@@ -160,8 +175,8 @@
   "topMasks": [
     {
       "mask": "**********",
-      "count": 38,
-      "sales": 165300
+      "count": 40,
+      "sales": 171300
     },
     {
       "mask": "***AAAA***",
@@ -174,14 +189,14 @@
       "sales": 21040
     },
     {
+      "mask": "******0A0A",
+      "count": 9,
+      "sales": 20200
+    },
+    {
       "mask": "*****77777",
       "count": 8,
       "sales": 640000
-    },
-    {
-      "mask": "******0A0A",
-      "count": 8,
-      "sales": 16200
     },
     {
       "mask": "******ABAB",
@@ -195,23 +210,33 @@
     },
     {
       "mask": "***AAABBCC",
-      "count": 5,
-      "sales": 20200
+      "count": 6,
+      "sales": 23200
     },
     {
       "mask": "******ABBA",
-      "count": 5,
-      "sales": 6900
+      "count": 6,
+      "sales": 9300
     },
     {
-      "mask": "***00000BC",
-      "count": 4,
-      "sales": 156000
+      "mask": "***AAA*BB*",
+      "count": 5,
+      "sales": 14900
     }
   ],
   "topSubMasks": [
     {
-      "submask": "***1411111",
+      "submask": "***5977777",
+      "count": 2,
+      "sales": 160000
+    },
+    {
+      "submask": "***4444448",
+      "count": 1,
+      "sales": 88000
+    },
+    {
+      "submask": "***6277777",
       "count": 1,
       "sales": 80000
     },
@@ -231,34 +256,24 @@
       "sales": 80000
     },
     {
-      "submask": "***6277777",
-      "count": 1,
-      "sales": 80000
-    },
-    {
       "submask": "***9999636",
       "count": 1,
       "sales": 80000
     },
     {
-      "submask": "***2266666",
+      "submask": "***1411111",
       "count": 1,
-      "sales": 77000
+      "sales": 80000
     },
     {
-      "submask": "***0188888",
+      "submask": "***3977777",
       "count": 1,
-      "sales": 70000
+      "sales": 80000
     },
     {
-      "submask": "***1955555",
+      "submask": "***0477777",
       "count": 1,
-      "sales": 70000
-    },
-    {
-      "submask": "***6655555",
-      "count": 1,
-      "sales": 70000
+      "sales": 80000
     }
   ],
   "dailySales": [
@@ -296,11 +311,11 @@
     },
     {
       "date": "05.12.2026",
-      "personal": 685800,
+      "personal": 673800,
       "cpo": 3000,
       "app": 2400,
-      "total": 691200,
-      "count": 68
+      "total": 679200,
+      "count": 67
     },
     {
       "date": "06.12.2026",
@@ -336,11 +351,11 @@
     },
     {
       "date": "10.12.2026",
-      "personal": 0,
-      "cpo": 0,
-      "app": 0,
-      "total": 0,
-      "count": 0
+      "personal": 25800,
+      "cpo": 6000,
+      "app": 99200,
+      "total": 131000,
+      "count": 15
     },
     {
       "date": "11.12.2026",
@@ -538,9 +553,9 @@
     },
     {
       "day": "Четверг",
-      "sales": 330000,
-      "count": 21,
-      "averageCheck": 15714.285714285714
+      "sales": 461000,
+      "count": 36,
+      "averageCheck": 12805.555555555555
     },
     {
       "day": "Пятница",
@@ -550,34 +565,34 @@
     },
     {
       "day": "Суббота",
-      "sales": 691200,
-      "count": 68,
-      "averageCheck": 10164.70588235294
+      "sales": 679200,
+      "count": 67,
+      "averageCheck": 10137.313432835821
     }
   ],
   "daily": {
     "todaySales": 0,
-    "yesterdaySales": 423700,
+    "yesterdaySales": 131000,
     "change": -100,
-    "averageDaily": 266871.1111111111,
-    "bestDaySales": 691200,
+    "averageDaily": 252084,
+    "bestDaySales": 679200,
     "bestDayDate": "05.12.2026",
-    "neededPerDay": 99381.54545454546,
-    "daysLeft": 22,
-    "planCompletion": 52.34780963656169,
-    "remaining": 2186394
+    "neededPerDay": 98447.33333333333,
+    "daysLeft": 21,
+    "planCompletion": 54.941400111676955,
+    "remaining": 2067394
   },
   "forecast": {
-    "month": 8273004.444444445,
-    "completion": 180.30912208149027,
-    "pace": 180.30912208149027,
-    "deviation": 80.30912208149027,
-    "gap": 3684770.444444445
+    "month": 7814604,
+    "completion": 170.31834034619854,
+    "pace": 170.31834034619854,
+    "deviation": 70.31834034619854,
+    "gap": 3226370
   },
-  "sourceRows": 197,
-  "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
+  "sourceRows": 212,
+  "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
   "planAllocation": "ВРЕМЕННЫЙ ОРИЕНТИР: план ноября 2026 перенесён для визуализации декабрьского темпа, декабрьский план не утверждён.",
-  "logicVersion": "dec-10-test-comment-excluded-from-all-statistics-v8",
+  "logicVersion": "dec-11-excel-full-reconciliation-212rows-207sales-v9",
   "classificationRules": {
     "baseline": "Полностью сохранить правила 01–15.10.2026; единственная замена в личных продажах с 01.11.2026: ответственный Еремин Валентин Андреевич → Кулемин Алексей Александрович.",
     "referencePeriod": "01.10.2026–15.10.2026",
@@ -678,44 +693,33 @@
     "matchMode": "contains"
   },
   "sourceReconciliation": {
-    "previousFile": "Исходник для дашборда(20261210-074525).xlsx",
-    "previousRows": 172,
-    "unchangedRows": 172,
-    "newRows": 25,
-    "addedRevenue": 426700,
-    "addedMargin": 227049.53,
-    "addedCount": 23,
-    "withdrawals": 3,
-    "withdrawalsTotalRevenue": 3000,
-    "withdrawalsExcludedFromCount": true,
-    "withdrawalsNegativeMargin": -43125,
-    "novemberUnchanged": true,
-    "cleanMarkerExclusions": 0,
+    "previousFile": "Исходник для дашборда(20261210-081930).xlsx",
+    "currentFile": "Исходник для дашборда(20261211-061007).xlsx",
+    "sourceRows": 212,
+    "rawRowsPrevious": 197,
+    "sourceRowDelta": 15,
+    "rawSales": 2523840,
+    "rawMargin": 1720961.83,
+    "testExcludedRows": 1,
+    "testExcludedRevenue": 3000,
+    "testExcludedMargin": 2392.8,
+    "withdrawals": 4,
+    "withdrawalRevenue": 4000,
+    "withdrawalCountZero": true,
+    "correctedHistoricalDaily": "05.12.2026",
+    "priorHistoricalMonthFilesUnchanged": true,
     "monthlyPlanProvisional": true,
-    "oneNewTestComment": "не собирать, тест",
-    "umbraConfirmedCpo": true,
-    "umbraRateRule": "same as Babich",
-    "umbraPayout": 300,
-    "testCommentNoPayout": true,
-    "testCommentPayoutReduction": 300,
-    "testCommentExcludedCompletely": true,
-    "testCommentExcludedRecord": {
-      "date": "09.12.2026",
-      "phone": "9613781010",
-      "responsible": "Умбра Илларион Андреевич",
-      "sales": 3000,
-      "margin": 2392.8,
-      "count": 1,
-      "payout": 300
-    }
+    "actualSales": 2520840,
+    "actualMargin": 1718569.03,
+    "actualCount": 207
   },
   "cleanSalesDerivation": {
-    "sourceFile": "Исходник для дашборда(20261210-081930).xlsx",
-    "rowsChecked": 197,
+    "sourceFile": "Исходник для дашборда(20261211-061007).xlsx",
+    "rowsChecked": 212,
     "rowsExcludedByCommentMarker": 0,
     "amountExcludedByCommentMarker": 0,
     "marginExcludedByCommentMarker": 0,
-    "note": "Из 197 исходных операций одна тестовая Умбры «не собирать, тест» исключена из всех показателей и выплат; три вывода собственных номеров не добавляют количество продаж. Итого 196 учитываемых операций, 193 продажи.",
+    "note": "212 операций в исходном Excel (1–10 декабря). 1 тестовая исключена полностью; 4 вывода собственных номеров влияют на сумму/маржу, но не количество продаж. 207 продаж.",
     "additionalTestCommentExcludedRows": 1,
     "additionalTestCommentExcludedRevenue": 3000,
     "additionalTestCommentExcludedMargin": 2392.8
